@@ -1,0 +1,1889 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>LOG 2026 — @jini5098의 GitHub 연말정산</title>
+<meta name="description" content="2026.05.16 → 2026.12.26. 한 사람이 8개월간 쏘아 올린 33개의 세계 — @jini5098의 공개 GitHub 기록으로 만든 날짜별 연말정산.">
+<meta name="theme-color" content="#06070d">
+<meta property="og:type" content="website">
+<meta property="og:title" content="LOG 2026 — @jini5098의 GitHub 연말정산">
+<meta property="og:description" content="한 사람이 8개월간 쏘아 올린 33개의 세계. 28개의 라이브 사이트와 623개의 커밋, 날짜별로 넘겨 보는 2026 연말정산.">
+<meta property="og:url" content="https://jini5098.github.io/log-2026/">
+<meta property="og:site_name" content="LOG 2026">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://jini5098.github.io/log-2026/og-cover.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="800">
+<meta property="og:image:alt" content="LOG 2026 — 2026.05.16 → 2026.12.26 · 한 사람이 8개월간 쏘아 올린 33개의 세계">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="LOG 2026 — @jini5098의 GitHub 연말정산">
+<meta name="twitter:description" content="2026.05.16 → 2026.12.26 · 33개 공개 저장소 · 28개 라이브 사이트 · 623 커밋.">
+<meta name="twitter:image" content="https://jini5098.github.io/log-2026/og-cover.png">
+<meta name="twitter:image:alt" content="LOG 2026 — 2026.05.16 → 2026.12.26 · 한 사람이 8개월간 쏘아 올린 33개의 세계">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%233FF5C6'/%3E%3Cstop offset='.55' stop-color='%235FD0F5'/%3E%3Cstop offset='1' stop-color='%23A78BFA'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%2306070d'/%3E%3Ccircle cx='32' cy='32' r='14' fill='url(%23g)'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap">
+<style>
+/* ============================================================
+   LOG 2026 — @jini5098 GitHub 연말정산
+   deep-obsidian glass / aurora / mono metrics
+   ============================================================ */
+:root{
+  --bg:#06070d;
+  --bg2:#0a0c16;
+  --ink:#f3f5fb;
+  --ink2:#c6cce0;
+  --muted:#8c94ab;
+  --dim:#5f6780;
+  --line:rgba(255,255,255,.10);
+  --line2:rgba(255,255,255,.06);
+  --glass:rgba(255,255,255,.04);
+  --glass2:rgba(255,255,255,.065);
+  --mint:#3FF5C6;
+  --sky:#5FD0F5;
+  --violet:#A78BFA;
+  --amber:#FFC44D;
+  --coral:#FF6B81;
+  --steel:#8B9CFF;
+  --mono:'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Noto Sans Mono CJK KR', monospace;
+  --sans:'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans CJK KR', 'Noto Sans KR', 'Malgun Gothic', sans-serif;
+  --top:64px;
+  --pad:28px;
+  --maxw:1240px;
+  --r:28px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--top) + 16px);-webkit-text-size-adjust:100%;overflow-x:hidden}
+body{
+  background:var(--bg);
+  color:var(--ink);
+  font-family:var(--sans);
+  font-size:16px;
+  line-height:1.6;
+  letter-spacing:-.01em;
+  overflow-x:hidden;
+  padding-top:var(--top);
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+::selection{background:var(--mint);color:#05070d}
+a{color:inherit}
+button{font-family:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--mint);outline-offset:3px;border-radius:8px}
+.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+
+/* ---------- background layers ---------- */
+#stars{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.aurora{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.aurora i{position:absolute;display:block;border-radius:50%;opacity:.9;will-change:transform}
+.aurora i:nth-child(1){width:70vw;height:70vw;left:-22vw;top:-28vw;background:radial-gradient(closest-side,rgba(103,88,255,.30),rgba(103,88,255,.08) 45%,transparent 72%);animation:drift1 26s ease-in-out infinite alternate}
+.aurora i:nth-child(2){width:58vw;height:58vw;right:-20vw;top:-10vw;background:radial-gradient(closest-side,rgba(63,245,198,.20),rgba(63,245,198,.05) 48%,transparent 72%);animation:drift2 32s ease-in-out infinite alternate}
+.aurora i:nth-child(3){width:64vw;height:64vw;left:18vw;bottom:-38vw;background:radial-gradient(closest-side,rgba(255,107,129,.13),rgba(95,208,245,.06) 46%,transparent 72%);animation:drift3 38s ease-in-out infinite alternate}
+@keyframes drift1{to{transform:translate3d(6vw,5vw,0) scale(1.08)}}
+@keyframes drift2{to{transform:translate3d(-5vw,6vw,0) scale(1.12)}}
+@keyframes drift3{to{transform:translate3d(-4vw,-5vw,0) scale(1.06)}}
+body::after{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.5;
+  background-image:radial-gradient(rgba(255,255,255,.05) 1px, transparent 1px);background-size:44px 44px;
+  -webkit-mask-image:radial-gradient(ellipse at 50% 0%, #000 0%, transparent 62%);mask-image:radial-gradient(ellipse at 50% 0%, #000 0%, transparent 62%)}
+main{position:relative;z-index:1}
+
+/* ---------- top bar ---------- */
+.topbar{position:fixed;top:0;left:0;right:0;z-index:50;height:var(--top);display:flex;align-items:center;gap:18px;
+  padding:0 26px;background:rgba(6,7,13,.66);border-bottom:1px solid var(--line2);
+  -webkit-backdrop-filter:blur(18px) saturate(1.5);backdrop-filter:blur(18px) saturate(1.5)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--mono);font-weight:700;font-size:15px;letter-spacing:.06em;white-space:nowrap}
+.brand-mark{width:20px;height:20px;border-radius:7px;background:conic-gradient(from 210deg,var(--mint),var(--sky),var(--violet),var(--mint));box-shadow:0 0 18px rgba(63,245,198,.55)}
+.nav{display:flex;align-items:center;gap:4px;margin-left:auto}
+.nav a{position:relative;padding:8px 14px;border-radius:999px;font-size:13.5px;font-weight:600;color:var(--muted);text-decoration:none;white-space:nowrap;transition:color .2s,background .2s}
+.nav a:hover{color:var(--ink);background:rgba(255,255,255,.05)}
+.nav a.active{color:var(--ink);background:rgba(255,255,255,.08);box-shadow:inset 0 0 0 1px rgba(255,255,255,.09)}
+.nav a.active::after{content:"";position:absolute;left:50%;bottom:2px;width:4px;height:4px;border-radius:50%;background:var(--mint);transform:translateX(-50%);box-shadow:0 0 10px var(--mint)}
+.sound{flex:none;display:inline-flex;align-items:center;gap:7px;height:36px;padding:0 12px;border-radius:999px;border:1px solid var(--line);background:var(--glass);color:var(--muted);font-size:12.5px;font-weight:600;cursor:pointer;transition:all .2s;margin-left:6px}
+.sound:hover{color:var(--ink);border-color:rgba(255,255,255,.24)}
+.sound svg{width:16px;height:16px}
+.sound[aria-pressed="true"]{color:#05070d;background:linear-gradient(120deg,var(--mint),var(--sky));border-color:transparent}
+.sound[aria-pressed="true"] .wave{opacity:1}
+.sound .wave{opacity:.25;transition:opacity .2s}
+
+/* ---------- shared ---------- */
+.section{max-width:var(--maxw);margin:0 auto;padding:108px var(--pad) 26px;position:relative}
+.sec-head{margin-bottom:34px;max-width:820px}
+.sec-index{display:flex;align-items:center;gap:12px;font-family:var(--mono);font-size:12px;font-weight:600;letter-spacing:.22em;color:var(--mint);margin-bottom:16px}
+.sec-index::before{content:"";width:28px;height:1px;background:currentColor;opacity:.7}
+.sec-head h2{font-size:clamp(32px,4.6vw,54px);font-weight:800;letter-spacing:-.035em;line-height:1.08}
+.sec-head .lead{margin-top:14px;color:var(--muted);font-size:clamp(15px,1.6vw,17.5px);line-height:1.65;word-break:keep-all}
+.glass{background:linear-gradient(180deg,rgba(255,255,255,.055),rgba(255,255,255,.026));border:1px solid var(--line);
+  box-shadow:0 40px 90px -40px rgba(0,0,0,.85), inset 0 1px 0 rgba(255,255,255,.07);border-radius:var(--r);
+  -webkit-backdrop-filter:blur(14px) saturate(1.25);backdrop-filter:blur(14px) saturate(1.25)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:15px 26px;border-radius:999px;font-weight:700;font-size:15.5px;letter-spacing:-.01em;border:1px solid var(--line);background:rgba(255,255,255,.055);color:var(--ink);cursor:pointer;text-decoration:none;transition:transform .18s ease, box-shadow .25s ease, background .2s, border-color .2s;white-space:nowrap}
+.btn:hover{transform:translateY(-2px);background:rgba(255,255,255,.09);border-color:rgba(255,255,255,.24)}
+.btn.primary{background:linear-gradient(120deg,#3FF5C6,#5FD0F5 55%,#A78BFA);color:#05070d;border-color:transparent;box-shadow:0 14px 44px -14px rgba(63,245,198,.6)}
+.btn.primary:hover{box-shadow:0 20px 54px -14px rgba(95,208,245,.66);background:linear-gradient(120deg,#59ffd4,#77daff 55%,#b9a2ff)}
+.btn svg{width:17px;height:17px}
+.btn.sm{padding:11px 20px;font-size:13.5px}
+.mono-tile{flex:none;display:grid;place-items:center;width:54px;height:54px;border-radius:16px;font-family:var(--mono);font-weight:700;font-size:16px;letter-spacing:-.02em;color:#05070d;
+  background:radial-gradient(120% 120% at 18% 8%, var(--c,#3FF5C6) 0%, var(--c,#3FF5C6) 34%, rgba(255,255,255,.05) 92%);
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.22), 0 10px 26px -10px var(--c,#3FF5C6)}
+.mono-tile.long{font-size:12.5px}
+.mono-tile.sm{width:42px;height:42px;border-radius:12px;font-size:13px}
+.mono-tile.sm.long{font-size:10.5px}
+.cat-badge{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;font-size:11.5px;font-weight:600;color:var(--ink2);background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.08);white-space:nowrap}
+.cat-badge::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--c,#fff);box-shadow:0 0 8px var(--c,#fff)}
+.badge-state{display:inline-flex;align-items:center;gap:5px;padding:4px 9px;border-radius:999px;font-size:11px;font-weight:700;letter-spacing:.02em;border:1px solid rgba(255,255,255,.1);color:var(--muted);background:rgba(255,255,255,.03);white-space:nowrap}
+.badge-state.live{color:#062018;background:var(--mint);border-color:transparent}
+.badge-state.closed{color:#ffd9de;background:rgba(255,107,129,.16);border-color:rgba(255,107,129,.35)}
+.badge-state.tool{color:#cfd6ee;background:rgba(139,156,255,.14);border-color:rgba(139,156,255,.3)}
+
+/* ---------- hero ---------- */
+.hero{position:relative;max-width:var(--maxw);margin:0 auto;padding:14px var(--pad) 40px;min-height:calc(100vh - var(--top));display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+.hero-inner{position:relative;width:100%;z-index:2}
+.orb{position:absolute;left:50%;top:44%;width:min(760px,88vw);aspect-ratio:1;transform:translate(-50%,-50%);z-index:0;pointer-events:none;border-radius:50%;overflow:hidden;
+  border:1px solid rgba(255,255,255,.06);box-shadow:inset 0 0 120px rgba(103,88,255,.10)}
+.orb::before{content:"";position:absolute;inset:0;border-radius:50%;
+  background:conic-gradient(from 0deg, transparent 0 68%, rgba(63,245,198,.85) 82%, rgba(167,139,250,.9) 94%, transparent 100%);
+  -webkit-mask:radial-gradient(closest-side, transparent 69.5%, #000 70.4% 71%, transparent 71.6%);
+  mask:radial-gradient(closest-side, transparent 69.5%, #000 70.4% 71%, transparent 71.6%);
+  animation:spin 22s linear infinite}
+.orb::after{content:"";position:absolute;inset:9%;border-radius:50%;border:1px dashed rgba(255,255,255,.07);animation:spin 70s linear infinite reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.045);
+  font-family:var(--mono);font-size:11.5px;font-weight:600;letter-spacing:.18em;color:var(--ink2)}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--mint);box-shadow:0 0 12px var(--mint);animation:pulse 2.2s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.35;transform:scale(.8)}}
+.range{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:18px;font-family:var(--mono);font-size:clamp(12px,1.5vw,15px);font-weight:600;letter-spacing:.28em;color:var(--ink2)}
+.range .arrow{position:relative;width:64px;height:1px;background:linear-gradient(90deg,rgba(63,245,198,.2),var(--mint),rgba(167,139,250,.2))}
+.range .arrow::after{content:"";position:absolute;right:-1px;top:-3px;width:7px;height:7px;border-top:1.5px solid var(--violet);border-right:1.5px solid var(--violet);transform:rotate(45deg)}
+.mega{margin-top:4px;font-size:clamp(74px,14vw,172px);font-weight:900;letter-spacing:-.055em;line-height:.92;white-space:nowrap;
+  background:linear-gradient(100deg,#ffffff 0%,#dfe6ff 34%,#8ff2dd 70%,#b9a2ff 100%);-webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 0 46px rgba(120,130,255,.28))}
+.tagline{margin-top:14px;font-size:clamp(17px,2.2vw,25px);font-weight:700;letter-spacing:-.02em;color:var(--ink);word-break:keep-all}
+.tagline b{font-family:var(--mono);font-weight:700;font-size:1.12em;background:linear-gradient(120deg,var(--mint),var(--sky));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lede{margin:10px auto 0;max-width:610px;color:var(--muted);font-size:clamp(14px,1.5vw,16px);line-height:1.65;word-break:keep-all}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:18px}
+.kpi{position:relative;overflow:hidden;padding:17px 20px 15px;border-radius:22px;text-align:left;background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.025));border:1px solid var(--line);box-shadow:inset 0 1px 0 rgba(255,255,255,.06)}
+.kpi::before{content:"";position:absolute;left:20px;right:20px;top:0;height:2px;border-radius:2px;background:linear-gradient(90deg,var(--k,var(--mint)),transparent)}
+.kpi-k{font-size:12.5px;font-weight:600;color:var(--muted);letter-spacing:.02em}
+.kpi-v{margin-top:4px;font-family:var(--mono);font-weight:700;font-size:clamp(34px,4vw,50px);letter-spacing:-.04em;line-height:1.05;font-variant-numeric:tabular-nums}
+.kpi-v small{font-size:.42em;font-weight:600;margin-left:4px;color:var(--muted);letter-spacing:0}
+.kpi-sub{margin-top:6px;font-family:var(--mono);font-size:11.5px;color:var(--dim);letter-spacing:.01em}
+.hero-cta{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:14px;flex-wrap:wrap}
+.hero-rhythm{margin-top:12px;display:grid;grid-template-columns:repeat(8,1fr);gap:8px;align-items:end}
+.rhythm-bar{display:flex;flex-direction:column;align-items:stretch;gap:5px;padding:6px 4px 4px;border-radius:14px;border:1px solid transparent;background:transparent;cursor:pointer;transition:background .2s,border-color .2s}
+.rhythm-bar:hover{background:rgba(255,255,255,.05);border-color:var(--line)}
+.rhythm-bar .rb-track{height:36px;display:flex;align-items:flex-end;justify-content:center}
+.rhythm-bar .rb-fill{width:100%;max-width:38px;border-radius:6px 6px 3px 3px;background:linear-gradient(180deg,rgba(255,255,255,.42),rgba(255,255,255,.12));height:var(--h,8%);transition:height .5s cubic-bezier(.2,.9,.2,1)}
+.rhythm-bar.hot .rb-fill{background:linear-gradient(180deg,var(--mint),var(--sky) 60%,rgba(167,139,250,.75));box-shadow:0 0 22px rgba(63,245,198,.35)}
+.rhythm-bar .rb-lab{font-family:var(--mono);font-size:10.5px;color:var(--dim);letter-spacing:.04em}
+.rhythm-bar .rb-lab b{display:block;font-size:12px;color:var(--ink2);font-weight:600}
+.scroll-hint{margin-top:22px;display:flex;flex-direction:column;align-items:center;gap:8px;color:var(--dim);font-family:var(--mono);font-size:10.5px;letter-spacing:.26em;z-index:2}
+.scroll-hint i{display:block;width:1px;height:30px;background:linear-gradient(180deg,var(--mint),transparent);animation:drip 2s ease-in-out infinite}
+@keyframes drip{0%{transform:scaleY(.2);transform-origin:top;opacity:0}50%{transform:scaleY(1);opacity:1}100%{transform:scaleY(.2);transform-origin:bottom;opacity:0}}
+
+/* ---------- timeline deck ---------- */
+.deck{padding:26px 26px 30px;overflow:hidden}
+.month-bar{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-ms-overflow-style:none}
+.month-bar::-webkit-scrollbar{display:none}
+.m-pill{flex:1 0 auto;min-width:106px;display:flex;flex-direction:column;gap:2px;align-items:flex-start;padding:11px 14px;border-radius:16px;border:1px solid var(--line);background:rgba(255,255,255,.03);cursor:pointer;text-align:left;transition:all .2s}
+.m-pill:hover{border-color:rgba(255,255,255,.25);background:rgba(255,255,255,.06)}
+.m-pill b{font-size:15px;font-weight:800;letter-spacing:-.01em}
+.m-pill span{font-family:var(--mono);font-size:10.5px;color:var(--muted);letter-spacing:.01em}
+.m-pill.on{background:linear-gradient(180deg,rgba(63,245,198,.18),rgba(63,245,198,.05));border-color:rgba(63,245,198,.55);box-shadow:0 0 0 1px rgba(63,245,198,.25), 0 14px 34px -18px rgba(63,245,198,.6)}
+.m-pill.on span{color:#a9f7e3}
+.m-pill.quiet b{color:var(--muted)}
+.m-pill .quiet-tag{display:inline-block;margin-left:6px;font-size:9.5px;padding:1px 6px;border-radius:99px;background:rgba(255,255,255,.07);color:var(--muted);vertical-align:middle}
+.month-chart{display:grid;grid-template-columns:repeat(8,1fr);gap:10px;align-items:end;margin-top:18px;padding:16px 14px 12px;border-radius:20px;background:rgba(0,0,0,.22);border:1px solid var(--line2)}
+.mcol{display:flex;flex-direction:column;align-items:center;gap:6px;background:none;border:0;cursor:pointer;padding:0;min-width:0}
+.mcol .bar-track{width:100%;height:86px;display:flex;align-items:flex-end;justify-content:center}
+.mcol .bar{width:min(70%,44px);height:var(--h,6%);border-radius:8px 8px 4px 4px;background:linear-gradient(180deg,rgba(255,255,255,.46),rgba(255,255,255,.13));transition:all .3s}
+.mcol:hover .bar{background:linear-gradient(180deg,var(--mint),rgba(63,245,198,.35))}
+.mcol.on .bar{background:linear-gradient(180deg,var(--mint),var(--sky) 58%,var(--violet));box-shadow:0 0 26px rgba(63,245,198,.45)}
+.mcol .val{font-family:var(--mono);font-size:11.5px;font-weight:600;color:var(--ink2)}
+.mcol .lab{font-family:var(--mono);font-size:11px;color:var(--dim)}
+.mcol.on .lab{color:var(--mint)}
+.month-note{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;margin-top:12px;font-size:13px;color:var(--muted)}
+.month-note b{color:var(--ink);font-weight:700}
+.month-note .mn-repos{font-family:var(--mono);font-size:12px;color:var(--ink2)}
+.deck-main{display:grid;grid-template-columns:352px minmax(0,1fr);gap:26px;margin-top:24px;align-items:start}
+.cal-panel{padding:18px 18px 16px;border-radius:22px;background:rgba(0,0,0,.22);border:1px solid var(--line2)}
+.cal-top{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:12px}
+.cal-top .cal-month{font-family:var(--mono);font-size:20px;font-weight:700;letter-spacing:-.02em}
+.cal-top .cal-sub{font-family:var(--mono);font-size:11px;color:var(--muted)}
+.cal-wk{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;margin-bottom:5px}
+.cal-wk span{text-align:center;font-family:var(--mono);font-size:10px;color:var(--dim);padding:2px 0}
+.cal-wk span:first-child{color:#ff8f9f}
+.cal-wk span:last-child{color:#8fb8ff}
+.cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}
+.cal-cell{position:relative;aspect-ratio:1/1;border-radius:11px;border:1px solid rgba(255,255,255,.05);background:rgba(255,255,255,.025);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-family:var(--mono);font-size:12.5px;color:var(--dim);padding:0;user-select:none}
+.cal-cell.empty{border-color:transparent;background:transparent}
+.cal-cell.has{cursor:pointer;color:var(--ink);background:rgba(63,245,198,var(--a,.14));border-color:rgba(63,245,198,calc(var(--a,.14) + .14));transition:transform .15s, box-shadow .2s}
+.cal-cell.has:hover{transform:translateY(-2px);box-shadow:0 8px 20px -8px rgba(63,245,198,.5)}
+.cal-cell.off{opacity:.28}
+.cal-cell .cnum{line-height:1}
+.cal-cell .cbar{width:56%;height:3px;border-radius:2px;background:rgba(255,255,255,.14);overflow:hidden}
+.cal-cell .cbar i{display:block;height:100%;width:var(--w,0%);background:var(--mint);border-radius:2px}
+.cal-cell .mk{position:absolute;top:3px;right:5px;font-size:9px;color:var(--amber);text-shadow:0 0 8px rgba(255,196,77,.8);line-height:1}
+.cal-cell.today{box-shadow:inset 0 0 0 1px rgba(255,255,255,.5)}
+.cal-cell.sel{z-index:2;box-shadow:0 0 0 2px #fff, 0 0 0 5px rgba(63,245,198,.35), 0 12px 30px -6px rgba(63,245,198,.55);border-color:transparent;background:rgba(63,245,198,.32);color:#fff}
+.cal-legend{margin-top:12px;font-size:11.5px;color:var(--dim);line-height:1.55}
+.cal-legend b{color:var(--ink2);font-weight:600}
+.cal-legend .kl{color:var(--amber)}
+.stage-panel{min-width:0}
+.scrub{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:18px;background:rgba(0,0,0,.22);border:1px solid var(--line2)}
+.step-btn{flex:none;display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.045);font-size:12.5px;font-weight:700;cursor:pointer;transition:all .18s;white-space:nowrap}
+.step-btn:hover:not(:disabled){background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.26)}
+.step-btn:disabled{opacity:.3;cursor:default}
+.step-btn small{font-family:var(--mono);font-size:10.5px;color:var(--muted);font-weight:500}
+.slider-wrap{flex:1;min-width:0;display:flex;flex-direction:column;gap:7px}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:6px;border-radius:99px;background:linear-gradient(90deg,var(--mint) 0%,var(--sky) var(--fill,0%),rgba(255,255,255,.12) var(--fill,0%));outline:none;cursor:pointer;margin:6px 0 2px}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:20px;height:20px;border-radius:50%;background:#fff;border:4px solid #06070d;box-shadow:0 0 0 2px var(--mint), 0 0 16px rgba(63,245,198,.8);cursor:grab}
+input[type=range]::-moz-range-thumb{width:14px;height:14px;border-radius:50%;background:#fff;border:4px solid #06070d;box-shadow:0 0 0 2px var(--mint)}
+.slider-meta{display:flex;justify-content:space-between;gap:10px;font-family:var(--mono);font-size:10.5px;color:var(--dim);letter-spacing:.02em}
+.slider-meta b{color:var(--ink2);font-weight:600}
+.spot{margin-top:14px;display:flex;flex-direction:column;gap:16px}
+.spot-date{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.spot-date-main{display:flex;align-items:baseline;gap:10px}
+.spot-year{font-family:var(--mono);font-size:14px;color:var(--dim);letter-spacing:.1em}
+.spot-md{font-family:var(--mono);font-size:clamp(40px,5vw,58px);font-weight:700;letter-spacing:-.05em;line-height:1;
+  background:linear-gradient(100deg,#fff,#bfeee2 62%,#c4b5fd);-webkit-background-clip:text;background-clip:text;color:transparent}
+.spot-info{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding-bottom:4px}
+.stat-chip{display:inline-flex;align-items:center;gap:6px;padding:5px 11px;border-radius:999px;font-size:12px;font-weight:600;color:var(--ink2);background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);white-space:nowrap}
+.stat-chip b{font-family:var(--mono);font-weight:700;color:var(--ink)}
+.stat-chip.wd{color:var(--mint);border-color:rgba(63,245,198,.3);background:rgba(63,245,198,.08)}
+.stat-chip.new{color:#ffe1a8;border-color:rgba(255,196,77,.3);background:rgba(255,196,77,.08)}
+.spot-label{display:flex;align-items:center;gap:8px;font-family:var(--mono);font-size:11px;font-weight:600;letter-spacing:.16em;color:var(--muted);text-transform:uppercase}
+.spot-label::after{content:"";flex:1;height:1px;background:var(--line2)}
+.spot-label .sp-dot{color:var(--amber)}
+.spot-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.pcard{display:flex;flex-direction:column;gap:10px;padding:16px;border-radius:22px;border:1px solid var(--line);background:linear-gradient(180deg,rgba(255,255,255,.055),rgba(255,255,255,.022));position:relative;overflow:hidden;transition:border-color .2s, box-shadow .25s, transform .2s}
+.pcard::before{content:"";position:absolute;left:0;right:0;top:0;height:2px;background:linear-gradient(90deg,var(--c,var(--mint)),transparent 70%)}
+.pcard:hover{border-color:rgba(255,255,255,.2);box-shadow:0 26px 60px -30px rgba(0,0,0,.9), 0 0 0 1px rgba(255,255,255,.04)}
+.pcard-prev{position:relative;height:96px;border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,.08);
+  background:radial-gradient(120% 150% at 12% 0%, var(--c,#3FF5C6) -10%, rgba(255,255,255,.05) 52%, rgba(0,0,0,.35) 100%)}
+.pcard-prev::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.055) 1px,transparent 1px);background-size:22px 22px;-webkit-mask-image:linear-gradient(180deg,#000,transparent 90%);mask-image:linear-gradient(180deg,#000,transparent 90%)}
+.pcard-prev .pv-dots{position:absolute;left:12px;top:10px;display:flex;gap:5px}
+.pcard-prev .pv-dots i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.35)}
+.pcard-prev .pv-mono{position:absolute;right:14px;top:50%;transform:translateY(-50%);font-family:var(--mono);font-weight:700;font-size:46px;letter-spacing:-.06em;color:rgba(255,255,255,.9);text-shadow:0 6px 30px rgba(0,0,0,.5);line-height:1}
+.pcard-prev .pv-mono.long{font-size:30px}
+.pcard-prev .pv-url{position:absolute;left:12px;bottom:10px;font-family:var(--mono);font-size:10.5px;color:rgba(255,255,255,.72);letter-spacing:.01em;max-width:78%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pcard-badges{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.time-badge{display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:999px;font-family:var(--mono);font-size:11px;font-weight:600;color:#062018;background:linear-gradient(120deg,var(--mint),var(--sky));white-space:nowrap}
+.time-badge.day{color:#ffe9b8;background:rgba(255,196,77,.14);border:1px solid rgba(255,196,77,.32)}
+.pcard-title{font-size:20px;font-weight:800;letter-spacing:-.025em;line-height:1.25}
+.pcard-desc{font-size:13px;color:var(--ink2);line-height:1.5}
+.pcard-story{font-size:13.5px;color:var(--muted);line-height:1.62;word-break:keep-all}
+.pcard-meta{display:flex;flex-wrap:wrap;gap:6px 8px;font-family:var(--mono);font-size:10.5px;color:var(--dim)}
+.pcard-meta span{padding:3px 8px;border-radius:7px;background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.06)}
+.pcard-meta span.hot{color:var(--mint);border-color:rgba(63,245,198,.25)}
+.pcard-actions{display:flex;flex-wrap:wrap;gap:7px;margin-top:auto;padding-top:4px}
+.mini-btn{display:inline-flex;align-items:center;gap:5px;padding:8px 13px;border-radius:11px;border:1px solid var(--line);background:rgba(255,255,255,.045);font-size:12.5px;font-weight:700;color:var(--ink);text-decoration:none;cursor:pointer;transition:all .18s;white-space:nowrap}
+.mini-btn:hover{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.26);transform:translateY(-1px)}
+.mini-btn.go{background:linear-gradient(120deg,var(--mint),var(--sky));color:#05070d;border-color:transparent}
+.mini-btn.go:hover{box-shadow:0 10px 26px -10px rgba(63,245,198,.7);background:linear-gradient(120deg,#5fffd6,#7ddcff)}
+.mini-btn.pv{color:var(--ink2)}
+.chips-label{font-family:var(--mono);font-size:10.5px;color:var(--dim);letter-spacing:.14em;margin-bottom:2px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:5px 10px;border-radius:999px;font-size:11.5px;font-weight:600;color:var(--ink2);background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.07)}
+.chip i{width:5px;height:5px;border-radius:50%;background:var(--c,#fff)}
+.chip b{font-family:var(--mono);font-weight:600;color:var(--muted);font-size:10.5px}
+.chip.more{color:var(--dim)}
+
+/* ---------- preview modal ---------- */
+.modal{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;padding:20px}
+.modal.open{display:flex}
+.modal-backdrop{position:absolute;inset:0;background:rgba(3,4,9,.78);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.modal-card{position:relative;width:min(880px,100%);max-height:calc(100vh - 40px);display:flex;flex-direction:column;padding:18px;border-radius:26px;background:#0b0d18;animation:pop .28s cubic-bezier(.2,.9,.2,1) both}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.98)}}
+.modal-head{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.modal-head .mh-text{min-width:0;flex:1}
+.modal-eyebrow{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;color:var(--mint)}
+.modal-head h3{font-size:18px;font-weight:800;letter-spacing:-.02em;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.modal-url{font-family:var(--mono);font-size:11px;color:var(--dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.icon-btn{flex:none;width:38px;height:38px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.05);font-size:16px;cursor:pointer;display:grid;place-items:center;transition:all .18s}
+.icon-btn:hover{background:rgba(255,255,255,.12)}
+.pv-frame{position:relative;flex:1;min-height:0;display:flex;flex-direction:column;gap:8px}
+.pv-frame iframe{width:100%;height:min(56vh,520px);border:1px solid var(--line);border-radius:16px;background:#fff}
+.pv-note{font-size:12px;color:var(--muted);line-height:1.5}
+.modal-foot{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+
+/* ---------- wrapped story deck ---------- */
+.wrapped{position:relative;padding:28px 30px 22px;overflow:hidden}
+.w-progress{position:absolute;left:0;right:0;top:0;height:2px;background:rgba(255,255,255,.06)}
+.w-progress i{display:block;height:100%;width:16.66%;background:linear-gradient(90deg,var(--mint),var(--sky),var(--violet));transition:width .45s cubic-bezier(.2,.9,.2,1);box-shadow:0 0 14px rgba(63,245,198,.6)}
+.w-stage{position:relative;min-height:560px;display:flex;align-items:stretch}
+.slide{display:none;width:100%;flex-direction:column;gap:18px}
+.slide.on{display:flex;animation:slideIn .5s cubic-bezier(.2,.9,.2,1) both}
+@keyframes slideIn{from{opacity:0;transform:translateY(14px)}}
+.s-head{display:flex;align-items:baseline;gap:14px}
+.s-no{font-family:var(--mono);font-size:13px;font-weight:600;color:var(--mint);letter-spacing:.12em}
+.s-head h3{font-size:clamp(22px,3.2vw,34px);font-weight:800;letter-spacing:-.03em;line-height:1.15}
+.s-note{font-size:14.5px;color:var(--muted);line-height:1.65;word-break:keep-all;max-width:820px}
+.s-note b{color:var(--ink);font-weight:700}
+.peak-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.peak-card{padding:20px 22px;border-radius:22px;border:1px solid var(--line);background:linear-gradient(160deg,rgba(63,245,198,.11),rgba(167,139,250,.06) 60%,rgba(255,255,255,.02));position:relative;overflow:hidden}
+.peak-card:nth-child(2){background:linear-gradient(160deg,rgba(255,196,77,.12),rgba(255,107,129,.06) 60%,rgba(255,255,255,.02))}
+.peak-k{font-family:var(--mono);font-size:11px;letter-spacing:.16em;color:var(--muted)}
+.peak-v{font-family:var(--mono);font-weight:700;font-size:clamp(40px,6vw,68px);letter-spacing:-.05em;line-height:1.08;margin-top:4px}
+.peak-sub{font-size:13px;color:var(--ink2);margin-top:2px}
+.mchart{display:grid;grid-template-columns:repeat(8,1fr);gap:10px;align-items:end;padding:16px 16px 10px;border-radius:20px;background:rgba(0,0,0,.22);border:1px solid var(--line2)}
+.mchart .mc{display:flex;flex-direction:column;align-items:center;gap:5px;min-width:0}
+.mchart .mc-track{height:120px;width:100%;display:flex;align-items:flex-end;justify-content:center}
+.mchart .mc-bar{width:min(64%,40px);height:var(--h,6%);border-radius:8px 8px 4px 4px;background:linear-gradient(180deg,rgba(255,255,255,.4),rgba(255,255,255,.1));transition:height .6s cubic-bezier(.2,.9,.2,1)}
+.mchart .mc.hot .mc-bar{background:linear-gradient(180deg,var(--mint),var(--sky) 55%,var(--violet));box-shadow:0 0 26px rgba(63,245,198,.45)}
+.mchart .mc-v{font-family:var(--mono);font-size:12.5px;font-weight:700;color:var(--ink)}
+.mchart .mc-l{font-family:var(--mono);font-size:11px;color:var(--dim)}
+.mchart .mc.hot .mc-l{color:var(--mint)}
+.cat-list{display:flex;flex-direction:column;gap:11px;margin-top:4px}
+.cat-row{display:grid;grid-template-columns:150px minmax(0,1fr) 74px;align-items:center;gap:14px}
+.cat-row .cr-name{display:flex;align-items:center;gap:8px;font-size:14.5px;font-weight:700;white-space:nowrap}
+.cat-row .cr-name i{width:9px;height:9px;border-radius:50%;background:var(--c);box-shadow:0 0 10px var(--c)}
+.cat-row .cr-bar{height:26px;border-radius:8px;background:rgba(255,255,255,.045);overflow:hidden;position:relative}
+.cat-row .cr-bar i{display:block;height:100%;width:0;border-radius:8px;background:linear-gradient(90deg,var(--c),rgba(255,255,255,.16));transition:width .8s cubic-bezier(.2,.9,.2,1)}
+.slide.on .cr-bar i{width:var(--w)}
+.cat-row .cr-val{font-family:var(--mono);font-size:13px;text-align:right;color:var(--ink2);white-space:nowrap}
+.cat-row .cr-val b{color:var(--ink);font-weight:700}
+.cat-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.lang-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.panel-sub{font-family:var(--mono);font-size:11px;letter-spacing:.16em;color:var(--muted);margin-bottom:10px;display:flex;align-items:center;gap:8px}
+.panel-sub::after{content:"";flex:1;height:1px;background:var(--line2)}
+.lang-row{display:grid;grid-template-columns:120px minmax(0,1fr) 96px;align-items:center;gap:10px;margin-bottom:9px;font-size:13.5px}
+.lang-row .lr-name{font-family:var(--mono);font-weight:600;font-size:12.5px;white-space:nowrap}
+.lang-row .lr-bar{height:9px;border-radius:99px;background:rgba(255,255,255,.06);overflow:hidden}
+.lang-row .lr-bar i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--mint),var(--sky));transition:width .8s cubic-bezier(.2,.9,.2,1)}
+.slide.on .lr-bar i{width:var(--w)}
+.lang-row .lr-val{font-family:var(--mono);font-size:11.5px;color:var(--ink2);text-align:right;white-space:nowrap}
+.size-item{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px dashed rgba(255,255,255,.08);font-size:13.5px}
+.size-item:last-child{border-bottom:0}
+.size-item .si-name{display:flex;align-items:center;gap:8px;font-weight:600;min-width:0}
+.size-item .si-name i{flex:none;width:6px;height:6px;border-radius:50%;background:var(--c,var(--mint))}
+.size-item .si-name span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.size-item .si-num{font-family:var(--mono);font-size:12px;color:var(--ink2);white-space:nowrap}
+.size-item .si-num b{color:var(--ink);font-weight:700}
+.sig-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.sig-card{display:flex;flex-direction:column;gap:9px;padding:17px;border-radius:20px;border:1px solid var(--line);background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.02));position:relative;overflow:hidden;transition:transform .2s, border-color .2s, box-shadow .25s}
+.sig-card::before{content:"";position:absolute;left:0;right:0;top:0;height:2px;background:linear-gradient(90deg,var(--c),transparent 75%)}
+.sig-card:hover{transform:translateY(-3px);border-color:rgba(255,255,255,.22);box-shadow:0 24px 50px -26px rgba(0,0,0,.9)}
+.sig-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.sig-no{font-family:var(--mono);font-size:11px;color:var(--dim);letter-spacing:.12em}
+.sig-card h4{font-size:17.5px;font-weight:800;letter-spacing:-.02em;line-height:1.25}
+.sig-card p{font-size:12.5px;color:var(--muted);line-height:1.55;word-break:keep-all;flex:1}
+.sig-meta{font-family:var(--mono);font-size:10.5px;color:var(--dim)}
+.title-hero{display:flex;flex-direction:column;gap:6px;padding:20px 24px;border-radius:22px;border:1px solid rgba(63,245,198,.35);background:linear-gradient(120deg,rgba(63,245,198,.14),rgba(167,139,250,.10) 60%,rgba(255,255,255,.02))}
+.title-hero .th-k{font-family:var(--mono);font-size:11px;letter-spacing:.18em;color:var(--mint)}
+.title-hero .th-v{font-size:clamp(32px,5vw,56px);font-weight:900;letter-spacing:-.04em;line-height:1.1;background:linear-gradient(100deg,#fff,#9ff3e0 55%,#c6b8ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.title-hero .th-sub{font-size:14px;color:var(--ink2);line-height:1.6;word-break:keep-all}
+.badges{display:grid;grid-template-columns:repeat(3,1fr);gap:11px}
+.badge{padding:14px 16px;border-radius:18px;border:1px solid var(--line);background:rgba(255,255,255,.035);display:flex;flex-direction:column;gap:4px}
+.badge .bd-top{display:flex;align-items:center;gap:7px}
+.badge .bd-dot{width:7px;height:7px;border-radius:50%;background:var(--c,var(--mint));box-shadow:0 0 10px var(--c,var(--mint))}
+.badge b{font-size:14.5px;font-weight:800;letter-spacing:-.015em}
+.badge span{font-size:12px;color:var(--muted);line-height:1.5;word-break:keep-all}
+.recent-list{display:flex;flex-direction:column;gap:6px}
+.recent-row{display:grid;grid-template-columns:86px minmax(0,1fr) auto;align-items:center;gap:12px;padding:10px 12px;border-radius:15px;border:1px solid transparent;transition:all .18s}
+.recent-row:hover{background:rgba(255,255,255,.04);border-color:var(--line2)}
+.rr-date{font-family:var(--mono);font-size:12px;color:var(--ink2);white-space:nowrap}
+.rr-date b{color:var(--mint);font-weight:700}
+.rr-main{min-width:0;display:flex;flex-direction:column;gap:2px}
+.rr-main .rr-title{font-size:14px;font-weight:700;line-height:1.35}
+.rr-main .rr-sub{font-size:12px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rr-right{display:flex;align-items:center;gap:8px}
+.rr-commits{font-family:var(--mono);font-size:11.5px;color:var(--ink2);white-space:nowrap}
+.w-ctrl{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:20px}
+.w-btn{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:rgba(255,255,255,.05);font-size:17px;cursor:pointer;transition:all .18s;display:grid;place-items:center}
+.w-btn:hover{background:linear-gradient(120deg,var(--mint),var(--sky));color:#05070d;border-color:transparent;box-shadow:0 12px 30px -12px rgba(63,245,198,.7)}
+.w-dots{display:flex;align-items:center;gap:7px}
+.w-dot{width:8px;height:8px;border-radius:99px;border:0;padding:0;background:rgba(255,255,255,.18);cursor:pointer;transition:all .25s}
+.w-dot:hover{background:rgba(255,255,255,.45)}
+.w-dot.on{width:26px;background:linear-gradient(90deg,var(--mint),var(--sky))}
+.w-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:10px;font-family:var(--mono);font-size:10.5px;color:var(--dim);letter-spacing:.05em}
+.w-foot b{color:var(--ink2);font-weight:600}
+
+/* ---------- archive ---------- */
+.archive-controls{padding:18px;display:flex;flex-direction:column;gap:14px;border-radius:24px}
+.ctl-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.seg{display:inline-flex;padding:4px;border-radius:14px;background:rgba(0,0,0,.28);border:1px solid var(--line2);gap:2px}
+.seg button{border:0;background:transparent;padding:9px 14px;border-radius:11px;font-size:13px;font-weight:700;color:var(--muted);cursor:pointer;transition:all .18s;white-space:nowrap}
+.seg button:hover{color:var(--ink)}
+.seg button.on{color:#05070d;background:linear-gradient(120deg,var(--mint),var(--sky));box-shadow:0 8px 22px -10px rgba(63,245,198,.6)}
+.seg button small{font-family:var(--mono);font-size:11px;opacity:.75;margin-left:4px;font-weight:600}
+.ctl-right{display:flex;align-items:center;gap:8px;margin-left:auto;flex-wrap:wrap}
+.search-wrap{position:relative}
+.search-wrap svg{position:absolute;left:12px;top:50%;transform:translateY(-50%);width:15px;height:15px;color:var(--dim);pointer-events:none}
+#searchInput{width:220px;height:42px;padding:0 14px 0 36px;border-radius:13px;border:1px solid var(--line);background:rgba(0,0,0,.28);color:var(--ink);font-family:inherit;font-size:13.5px;outline:none;transition:border-color .2s, box-shadow .2s}
+#searchInput::placeholder{color:var(--dim)}
+#searchInput:focus{border-color:rgba(63,245,198,.6);box-shadow:0 0 0 3px rgba(63,245,198,.14)}
+#sortSel{height:42px;padding:0 34px 0 14px;border-radius:13px;border:1px solid var(--line);background-color:rgba(0,0,0,.28);color:var(--ink);font-family:inherit;font-size:13px;font-weight:600;outline:none;cursor:pointer;-webkit-appearance:none;appearance:none;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%238c94ab' stroke-width='2.4'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center}
+#sortSel option{background:#0b0d18;color:var(--ink)}
+.pill-row{display:flex;flex-wrap:wrap;gap:7px}
+.pill{display:inline-flex;align-items:center;gap:7px;padding:8px 13px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.03);font-size:12.5px;font-weight:600;color:var(--ink2);cursor:pointer;transition:all .18s;white-space:nowrap}
+.pill:hover{border-color:rgba(255,255,255,.25);background:rgba(255,255,255,.07)}
+.pill i{width:7px;height:7px;border-radius:50%;background:var(--c,var(--muted))}
+.pill small{font-family:var(--mono);font-size:10.5px;color:var(--dim)}
+.pill.on{color:var(--ink);border-color:rgba(63,245,198,.55);background:rgba(63,245,198,.12)}
+.pill.on small{color:#a9f7e3}
+.result-line{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:12.5px;color:var(--muted)}
+.result-line b{color:var(--ink);font-family:var(--mono)}
+.link-btn{border:0;background:none;color:var(--mint);font-size:12.5px;font-weight:600;cursor:pointer;padding:4px 6px;border-radius:8px}
+.link-btn:hover{background:rgba(63,245,198,.1)}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(272px,1fr));gap:14px;margin-top:20px}
+.gcard{display:flex;flex-direction:column;gap:10px;padding:18px;border-radius:22px;border:1px solid var(--line);background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.02));position:relative;overflow:hidden;transition:transform .2s, border-color .2s, box-shadow .25s;animation:cardIn .35s ease both}
+@keyframes cardIn{from{opacity:0;transform:translateY(8px)}}
+.gcard::before{content:"";position:absolute;left:0;right:0;top:0;height:2px;background:linear-gradient(90deg,var(--c,var(--mint)),transparent 78%);opacity:.85}
+.gcard:hover{transform:translateY(-3px);border-color:rgba(255,255,255,.2);box-shadow:0 28px 60px -30px rgba(0,0,0,.92), 0 0 40px -22px var(--c,var(--mint))}
+.gcard-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.gcard-tags{display:flex;flex-direction:column;align-items:flex-end;gap:5px}
+.gcard-title{font-size:17.5px;font-weight:800;letter-spacing:-.025em;line-height:1.28}
+.gcard-desc{font-size:12.5px;color:var(--muted);line-height:1.55;word-break:keep-all;flex:1}
+.gcard-meta{display:flex;flex-wrap:wrap;gap:4px 6px;font-family:var(--mono);font-size:10.5px;color:var(--dim)}
+.gcard-meta span{padding:3px 7px;border-radius:7px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.055);white-space:nowrap}
+.gcard-actions{display:flex;flex-wrap:wrap;gap:6px;margin-top:2px}
+#gallery .empty{grid-column:1/-1;padding:54px 20px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:22px;font-size:14px}
+#gallery .empty b{display:block;color:var(--ink);font-size:17px;margin-bottom:6px}
+
+/* ---------- ticket ---------- */
+.ticket-actions{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.ticket{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 292px;border-radius:30px;overflow:hidden;border:1px solid rgba(255,255,255,.16);
+  background:linear-gradient(135deg,#101423 0%,#0a0d18 46%,#101a22 100%);box-shadow:0 50px 110px -50px rgba(0,0,0,.95), 0 0 90px -50px rgba(63,245,198,.5)}
+.ticket::before{content:"";position:absolute;inset:0;pointer-events:none;background:
+  radial-gradient(60% 90% at 0% 0%, rgba(63,245,198,.15), transparent 60%),
+  radial-gradient(50% 80% at 100% 100%, rgba(167,139,250,.16), transparent 62%),
+  radial-gradient(40% 60% at 70% 0%, rgba(255,196,77,.08), transparent 60%)}
+.t-main{position:relative;padding:28px 30px 26px;display:flex;flex-direction:column;gap:18px;min-width:0}
+.t-top{display:flex;align-items:center;justify-content:space-between;gap:10px;font-family:var(--mono);font-size:11px;letter-spacing:.2em;color:var(--mint)}
+.t-top .t-no{color:var(--dim);letter-spacing:.1em}
+.t-passenger{display:flex;flex-direction:column;gap:2px}
+.t-lab{font-family:var(--mono);font-size:9.5px;letter-spacing:.22em;color:var(--dim)}
+.t-name{font-family:var(--mono);font-weight:700;font-size:clamp(34px,4.6vw,52px);letter-spacing:-.05em;line-height:1.05}
+.t-route{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.t-route .tr-end{display:flex;flex-direction:column;gap:2px}
+.t-route .tr-end b{font-family:var(--mono);font-weight:700;font-size:clamp(22px,2.8vw,30px);letter-spacing:-.03em;line-height:1.1}
+.t-route .tr-end small{font-size:11.5px;color:var(--muted)}
+.t-arrow{flex:1;min-width:60px;display:flex;align-items:center;gap:6px;color:var(--dim);font-family:var(--mono);font-size:11px;letter-spacing:.02em}
+.t-arrow::before,.t-arrow::after{content:"";flex:1;height:1px;background-image:linear-gradient(90deg,var(--dim) 50%,transparent 0);background-size:8px 1px;background-repeat:repeat-x}
+.t-arrow span{color:var(--mint);font-size:14px}
+.t-grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.08);border-radius:18px;overflow:hidden}
+.t-cell{background:#0b0e19;padding:12px 16px;display:flex;flex-direction:column;gap:2px;min-width:0}
+.t-cell .tc-v{font-family:var(--mono);font-weight:700;font-size:clamp(17px,2.1vw,22px);letter-spacing:-.03em;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.t-cell .tc-v small{font-size:.56em;font-weight:600;color:var(--muted);margin-left:4px;letter-spacing:0}
+.t-sig{display:flex;flex-direction:column;gap:7px}
+.t-chips{display:flex;flex-wrap:wrap;gap:6px}
+.t-chips span{padding:5px 10px;border-radius:8px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.04);font-size:11.5px;font-weight:600;color:var(--ink2);white-space:nowrap}
+.t-stub{position:relative;padding:26px 22px 22px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:14px;text-align:center;
+  border-left:2px dashed rgba(255,255,255,.19);background:rgba(0,0,0,.22)}
+.t-stub::before,.t-stub::after{content:"";position:absolute;left:-11px;width:20px;height:20px;border-radius:50%;background:var(--bg);border:1px solid rgba(255,255,255,.14)}
+.t-stub::before{top:-11px}
+.t-stub::after{bottom:-11px}
+.t-stamp{transform:rotate(-5deg);padding:11px 16px 10px;border:2px solid rgba(63,245,198,.8);border-radius:14px;color:var(--mint);font-weight:900;font-size:19px;letter-spacing:.02em;line-height:1.18;box-shadow:0 0 0 1px rgba(63,245,198,.15) inset, 0 0 26px -8px rgba(63,245,198,.5);text-shadow:0 0 18px rgba(63,245,198,.4)}
+.t-stub-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;width:100%}
+.t-stub-grid .ts-cell{padding:9px 6px;border-radius:12px;border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.03)}
+.t-stub-grid b{display:block;font-family:var(--mono);font-weight:700;font-size:22px;letter-spacing:-.03em;line-height:1.15}
+.t-barcode{display:flex;align-items:stretch;gap:2px;height:46px;width:100%;padding:6px 10px;border-radius:8px;background:#f3f5fb;overflow:hidden}
+.t-barcode i{display:block;background:#06070d;border-radius:1px}
+.t-serial{font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;color:var(--dim)}
+.t-caption{margin-top:14px;font-size:12px;color:var(--dim);line-height:1.6}
+
+/* ---------- footer / toast ---------- */
+.site-foot{max-width:var(--maxw);margin:84px auto 0;padding:28px var(--pad) 42px;border-top:1px solid var(--line2);display:flex;align-items:flex-start;justify-content:space-between;gap:18px;flex-wrap:wrap;color:var(--dim);font-size:12.5px;line-height:1.7;position:relative;z-index:1}
+.site-foot b{color:var(--ink2);font-weight:700}
+.site-foot .foot-mono{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-align:right}
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);z-index:120;padding:12px 20px;border-radius:14px;background:rgba(12,15,26,.95);border:1px solid rgba(63,245,198,.45);color:var(--ink);font-size:13.5px;font-weight:600;box-shadow:0 22px 60px -18px rgba(0,0,0,.9), 0 0 30px -12px rgba(63,245,198,.5);opacity:0;pointer-events:none;transition:opacity .25s, transform .25s;max-width:calc(100vw - 32px);text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .deck-main{grid-template-columns:1fr}
+  .cal-panel{max-width:520px}
+  .lang-grid{grid-template-columns:1fr}
+  .sig-grid{grid-template-columns:repeat(2,1fr)}
+  .badges{grid-template-columns:repeat(2,1fr)}
+  .w-stage{min-height:0}
+}
+@media (max-width:820px){
+  :root{--top:102px;--pad:16px;--r:22px}
+  .topbar{height:var(--top);padding:8px 14px 0;flex-wrap:wrap;align-content:flex-start;row-gap:6px}
+  .brand{height:34px}
+  .sound{margin-left:auto;height:34px;padding:0 10px}
+  .sound span{display:none}
+  .nav{order:3;width:100%;margin:0;gap:2px;overflow-x:auto;padding-bottom:6px;scrollbar-width:none}
+  .nav::-webkit-scrollbar{display:none}
+  .nav a{padding:5px 11px;font-size:12.5px}
+  .section{padding:74px var(--pad) 14px}
+  .sec-head{margin-bottom:24px}
+  .hero{padding:30px var(--pad) 46px;min-height:0}
+  .range{gap:10px;letter-spacing:.16em}
+  .range .arrow{width:34px}
+  .kpis{grid-template-columns:repeat(2,1fr);gap:10px;margin-top:26px}
+  .kpi{padding:14px 14px 12px;border-radius:18px}
+  .kpi-v{font-size:32px}
+  .hero-rhythm{gap:4px;margin-top:22px}
+  .rhythm-bar{padding:6px 2px 4px}
+  .rhythm-bar .rb-track{height:34px}
+  .rhythm-bar .rb-lab b{font-size:10.5px}
+  .rhythm-bar .rb-lab{font-size:9px}
+  .deck{padding:14px 14px 18px}
+  .month-chart{gap:5px;padding:12px 8px 8px}
+  .mcol .bar-track{height:60px}
+  .mcol .val{font-size:10px}
+  .mcol .lab{font-size:10px}
+  .scrub{flex-wrap:wrap;gap:8px;padding:10px}
+  .slider-wrap{order:3;flex-basis:100%}
+  .step-btn{padding:8px 11px;font-size:12px}
+  .step-btn small{display:none}
+  .spot-cards{grid-template-columns:1fr}
+  .wrapped{padding:20px 16px 16px}
+  .peak-grid{grid-template-columns:1fr}
+  .mchart{gap:4px;padding:12px 8px 8px}
+  .mchart .mc-track{height:84px}
+  .mchart .mc-v{font-size:10.5px}
+  .cat-row{grid-template-columns:1fr;gap:6px}
+  .cat-row .cr-val{text-align:left}
+  .cat-list{gap:13px}
+  .sig-grid,.badges{grid-template-columns:1fr}
+  .lang-row{grid-template-columns:96px minmax(0,1fr) 84px;font-size:12.5px}
+  .recent-row{grid-template-columns:70px minmax(0,1fr) auto;gap:8px;padding:9px 8px}
+  .rr-main .rr-sub{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .rr-right .rr-jump{display:none}
+  .w-foot .w-hint{display:none}
+  .archive-controls{padding:14px}
+  .ctl-right{width:100%;margin-left:0}
+  .search-wrap{flex:1}
+  #searchInput{width:100%}
+  .gallery{grid-template-columns:1fr;margin-top:16px}
+  .ticket{grid-template-columns:1fr}
+  .t-main{padding:22px 18px 20px}
+  .t-top{font-size:10px;letter-spacing:.1em;white-space:nowrap;gap:8px}
+  .t-top .t-no{letter-spacing:.04em}
+  .t-stub{border-left:0;border-top:2px dashed rgba(255,255,255,.19);padding:20px 18px 18px;display:grid;grid-template-columns:1fr 1fr;text-align:left}
+  .t-stub::before,.t-stub::after{left:auto;top:-11px}
+  .t-stub::before{left:-11px}
+  .t-stub::after{right:-11px;bottom:auto}
+  .t-stamp{grid-column:1/-1;justify-self:start}
+  .t-barcode{grid-column:1/-1}
+  .t-serial{grid-column:1/-1;text-align:center}
+  .t-stub-grid{width:auto}
+  .site-foot{flex-direction:column;margin-top:50px;padding:22px var(--pad) 36px}
+  .site-foot .foot-mono{text-align:left}
+  .modal{padding:10px}
+  .modal-card{padding:12px}
+  .pv-frame iframe{height:min(52vh,420px)}
+}
+@media (max-width:420px){
+  .kpis{gap:8px}
+  .kpi-v{font-size:28px}
+  .cal-cell{font-size:11px;border-radius:9px}
+  .cal-grid,.cal-wk{gap:3px}
+  .step-btn span{max-width:64px;overflow:hidden;text-overflow:ellipsis}
+  .t-grid{grid-template-columns:1fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important}
+  html{scroll-behavior:auto}
+}
+
+</style>
+</head>
+<body>
+<canvas id="stars" aria-hidden="true"></canvas>
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+
+<header class="topbar">
+  <a class="brand" href="#hero" aria-label="LOG 2026 — 맨 위로"><span class="brand-mark" aria-hidden="true"></span>LOG 2026</a>
+  <nav class="nav" id="nav" aria-label="구역 이동">
+    <a href="#hero" data-spy="hero" class="active">오프닝</a>
+    <a href="#timeline" data-spy="timeline">날짜별</a>
+    <a href="#stories" data-spy="stories">스토리</a>
+    <a href="#archive" data-spy="archive">전체 사이트</a>
+    <a href="#ticket" data-spy="ticket">엔딩 티켓</a>
+  </nav>
+  <button class="sound" id="soundBtn" type="button" aria-pressed="false" aria-label="사운드 켜기" title="사운드 켜기 (기본 꺼짐)">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5Z"/><path class="wave" d="M15.5 8.5a5 5 0 0 1 0 7"/><path class="wave" d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>
+    <span id="soundLabel">소리</span>
+  </button>
+</header>
+
+<main>
+  <!-- ================= HERO ================= -->
+  <section class="hero" id="hero" aria-label="오프닝">
+    <div class="orb" aria-hidden="true"></div>
+    <div class="hero-inner">
+      <div class="eyebrow"><i aria-hidden="true"></i>GITHUB YEAR IN REVIEW · @jini5098</div>
+      <div class="range" aria-label="기간 2026년 5월 16일부터 12월 26일까지">
+        <span>2026.05.16</span><span class="arrow" aria-hidden="true"></span><span>2026.12.26</span>
+      </div>
+      <h1 class="mega">LOG 2026</h1>
+      <p class="tagline">한 사람이 8개월간 쏘아 올린 <b>33</b>개의 세계</p>
+      <p class="lede">2026년 5월 16일의 첫 저장소부터 12월 26일의 마지막 커밋까지. @jini5098이 공개한 GitHub 기록만 모아 날짜별로, 한 장씩 넘겨 보는 연말정산.</p>
+      <div class="kpis" id="kpis" aria-label="주요 숫자"></div>
+      <div class="hero-cta">
+        <a class="btn primary" href="#timeline">타임라인 출발 <span aria-hidden="true">→</span></a>
+        <a class="btn" href="#archive">사이트 전체 보기</a>
+      </div>
+      <div class="hero-rhythm" id="heroRhythm" aria-label="월별 커밋 리듬 — 월을 누르면 타임라인에서 열려요"></div>
+    </div>
+    <div class="scroll-hint" aria-hidden="true"><span>SCROLL</span><i></i></div>
+  </section>
+
+  <!-- ================= TIMELINE ================= -->
+  <section class="section" id="timeline" aria-label="날짜별 비행 갑판">
+    <header class="sec-head">
+      <div class="sec-index">02 — DATE-BY-DATE</div>
+      <h2>날짜별 비행 갑판</h2>
+      <p class="lead">활동한 58일을 달력과 스크러버로 하루씩 넘겨 보세요. 그날 태어난 저장소의 정확한 시각(KST)과 커밋 수, 손본 프로젝트를 모두 볼 수 있어요.</p>
+    </header>
+
+    <div class="deck glass">
+      <div class="month-bar" id="monthBar" role="tablist" aria-label="월 선택"></div>
+      <div class="month-chart" id="monthChart" aria-label="월별 커밋 막대 그래프"></div>
+      <div class="month-note" id="monthNote"></div>
+
+      <div class="deck-main">
+        <aside class="cal-panel" aria-label="월간 달력">
+          <div class="cal-top">
+            <span class="cal-month" id="calMonth">2026</span>
+            <span class="cal-sub" id="calSub"></span>
+          </div>
+          <div class="cal-wk" aria-hidden="true"><span>일</span><span>월</span><span>화</span><span>수</span><span>목</span><span>금</span><span>토</span></div>
+          <div class="cal-grid" id="calGrid"></div>
+          <div class="cal-legend"><span class="kl">✦</span> 새 저장소 · 막대 = 그날 커밋 · <b>흰 테두리</b> = 선택한 날</div>
+        </aside>
+
+        <div class="stage-panel">
+          <div class="scrub">
+            <button class="step-btn" id="prevDay" type="button" aria-label="이전 활동일">‹ <span id="prevLabel">이전 날</span></button>
+            <div class="slider-wrap">
+              <input type="range" id="dayRange" min="0" max="57" step="1" value="0" aria-label="활동일 이동">
+              <div class="slider-meta"><span id="stepMeta"></span><span>활동일 <b id="stepPos">1 / 58</b></span></div>
+            </div>
+            <button class="step-btn" id="nextDay" type="button" aria-label="다음 활동일"><span id="nextLabel">다음 날</span> ›</button>
+          </div>
+          <div class="spot" id="spot"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= STORIES ================= -->
+  <section class="section" id="stories" aria-label="2026 하이라이트 카드">
+    <header class="sec-head">
+      <div class="sec-index">03 — WRAPPED STORY</div>
+      <h2>넘겨 보는 2026 하이라이트</h2>
+      <p class="lead">여섯 장의 카드로 1년을 한 번에. 버튼, 점, 키보드 ← →, 모바일 스와이프로 넘길 수 있어요.</p>
+    </header>
+
+    <div class="wrapped glass" id="wrapped">
+      <div class="w-progress" aria-hidden="true"><i id="wBar"></i></div>
+      <div class="w-stage" id="wStage"></div>
+      <div class="w-ctrl">
+        <button class="w-btn" id="wPrev" type="button" aria-label="이전 카드">←</button>
+        <div class="w-dots" id="wDots" role="tablist" aria-label="카드 선택"></div>
+        <button class="w-btn" id="wNext" type="button" aria-label="다음 카드">→</button>
+      </div>
+      <div class="w-foot"><span>카드 <b id="wCount">01 / 06</b></span><span class="w-hint">← → 키로도 넘어가요</span></div>
+    </div>
+  </section>
+
+  <!-- ================= ARCHIVE ================= -->
+  <section class="section" id="archive" aria-label="전체 사이트 아카이브">
+    <header class="sec-head">
+      <div class="sec-index">04 — FULL ARCHIVE</div>
+      <h2>전체 사이트 아카이브</h2>
+      <p class="lead">33개 공개 저장소를 한 장씩. 라이브 사이트 28곳, 도구·프로필 5개. 검색하고, 갈래로 거르고, 원하는 순서로 정렬해 보세요.</p>
+    </header>
+
+    <div class="archive-controls glass">
+      <div class="ctl-row">
+        <div class="seg" id="scopeSeg" role="tablist" aria-label="보기 범위">
+          <button type="button" data-scope="all" class="on" role="tab" aria-selected="true">전체 <small>33</small></button>
+          <button type="button" data-scope="live" role="tab" aria-selected="false">라이브 사이트 <small>28</small></button>
+          <button type="button" data-scope="tool" role="tab" aria-selected="false">도구·프로필 <small>5</small></button>
+        </div>
+        <div class="ctl-right">
+          <div class="search-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input id="searchInput" type="search" placeholder="이름·키워드 검색" aria-label="사이트 검색" autocomplete="off">
+          </div>
+          <select id="sortSel" aria-label="정렬">
+            <option value="new">최신순</option>
+            <option value="old">오래된순</option>
+            <option value="commits">커밋순</option>
+            <option value="size">용량순</option>
+          </select>
+        </div>
+      </div>
+      <div class="pill-row" id="catPills" aria-label="갈래 필터"></div>
+      <div class="result-line"><span id="resultCount"></span><button type="button" class="link-btn" id="resetFilters">필터 초기화</button></div>
+    </div>
+
+    <div class="gallery" id="gallery" aria-live="polite"></div>
+  </section>
+
+  <!-- ================= TICKET ================= -->
+  <section class="section" id="ticket" aria-label="2026 엔딩 티켓">
+    <header class="sec-head">
+      <div class="sec-index">05 — ENDING TICKET</div>
+      <h2>2026 엔딩 티켓</h2>
+      <p class="lead">여권보다 짧고 영수증보다 예쁜, 올해의 탑승권. PNG로 저장하거나 요약을 복사해 가져가세요.</p>
+    </header>
+
+    <div class="ticket-actions">
+      <button class="btn primary" id="pngBtn" type="button">PNG 티켓 저장</button>
+      <button class="btn" id="copyBtn" type="button">요약 복사</button>
+    </div>
+    <div id="ticketCard"></div>
+    <p class="t-caption">표시된 숫자는 2026년 12월 26일(KST) 기준, @jini5098 · riplune의 공개 GitHub 저장소 33개에서 센 값이에요. 커밋 수는 기본 브랜치 기록 기준이며 자동 데이터 갱신 커밋도 포함합니다.</p>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div><b>LOG 2026</b> — @jini5098의 2026년 GitHub 공개 기록으로 만든 연말정산.<br>데이터: GitHub REST API · 2026.12.26 KST 수집 · 공개 저장소만 사용했어요.</div>
+  <div class="foot-mono">33 REPOS · 28 LIVE SITES · 623 COMMITS<br>2026.05.16 → 2026.12.26</div>
+</footer>
+
+<!-- preview modal -->
+<div class="modal" id="previewModal" aria-hidden="true">
+  <div class="modal-backdrop" data-close="1"></div>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="pvTitle">
+    <div class="modal-head">
+      <div class="mono-tile sm" id="pvTile" aria-hidden="true">--</div>
+      <div class="mh-text">
+        <div class="modal-eyebrow" id="pvCat">미리보기</div>
+        <h3 id="pvTitle">사이트 미리보기</h3>
+        <div class="modal-url" id="pvUrl"></div>
+      </div>
+      <button class="icon-btn" type="button" data-close="1" aria-label="미리보기 닫기">✕</button>
+    </div>
+    <div class="pv-frame">
+      <iframe id="pvFrame" title="사이트 미리보기 창" loading="lazy" referrerpolicy="no-referrer"></iframe>
+      <div class="pv-note">일부 사이트는 iframe 미리보기를 막을 수 있어요. 화면이 비어 있다면 "새 창에서 열기 ↗"를 눌러 주세요.</div>
+    </div>
+    <div class="modal-foot">
+      <a class="btn primary sm" id="pvOpen" href="#" target="_blank" rel="noopener">새 창에서 열기 ↗</a>
+      <a class="btn sm" id="pvGithub" href="#" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+const DATA = {"generatedAt":"2026-12-26T17:56:18+09:00","year":2026,"account":"jini5098","org":"riplune","range":{"start":"2026-05-16","end":"2026-12-26","startText":"2026.05.16","endText":"2026.12.26"},"totals":{"repos":33,"jiniRepos":32,"orgRepos":1,"live":28,"tools":5,"closed":2,"commits":623,"activeDays":58,"activeMonths":8,"streak":19,"streakStart":"2026-12-08","streakEnd":"2026-12-26","bytes":9118370,"bytesText":"8.70 MB","pwa":12,"createdInLastStretch":5},"busiest":{"month":"2026-12","monthLabel":"12월","monthCommits":468,"monthShare":75.1,"day":"2026-12-20","dayCommits":58,"dayCreated":["vitreo-island","money"]},"months":[{"key":"2026-05","month":5,"label":"5월","commits":32,"reposCreated":4,"repos":["LOG","Canvas","jini5098.github.io","shooter"],"activeDays":8,"firstDate":"2026-05-16","lastDate":"2026-05-31","firstIndex":0,"lastIndex":7},{"key":"2026-06","month":6,"label":"6월","commits":18,"reposCreated":2,"repos":["class.github.io","TED-BigData"],"activeDays":4,"firstDate":"2026-06-06","lastDate":"2026-06-26","firstIndex":8,"lastIndex":11},{"key":"2026-07","month":7,"label":"7월","commits":9,"reposCreated":1,"repos":["nexus-os"],"activeDays":2,"firstDate":"2026-07-06","lastDate":"2026-07-16","firstIndex":12,"lastIndex":13},{"key":"2026-08","month":8,"label":"8월","commits":3,"reposCreated":1,"repos":["Entry-Layer-Folders"],"activeDays":1,"firstDate":"2026-08-10","lastDate":"2026-08-10","firstIndex":14,"lastIndex":14},{"key":"2026-09","month":9,"label":"9월","commits":5,"reposCreated":0,"repos":[],"activeDays":3,"firstDate":"2026-09-06","lastDate":"2026-09-08","firstIndex":15,"lastIndex":17},{"key":"2026-10","month":10,"label":"10월","commits":32,"reposCreated":3,"repos":["typo","-","jump"],"activeDays":7,"firstDate":"2026-10-04","lastDate":"2026-10-28","firstIndex":18,"lastIndex":24},{"key":"2026-11","month":11,"label":"11월","commits":56,"reposCreated":11,"repos":["gaman","chaebi","pasta","bot","song","toy","365","chat","file","with","play"],"activeDays":11,"firstDate":"2026-11-07","lastDate":"2026-11-25","firstIndex":25,"lastIndex":35},{"key":"2026-12","month":12,"label":"12월","commits":468,"reposCreated":11,"repos":["riplune.github.io","sampler","jini5098","spell-forge","food","shape-master","flux-arcade","vitreo-island","money","shadow","vector"],"activeDays":22,"firstDate":"2026-12-01","lastDate":"2026-12-26","firstIndex":36,"lastIndex":57}],"days":[{"index":0,"date":"2026-05-16","month":5,"day":16,"weekday":"토요일","weekdayShort":"토","commits":1,"created":["LOG"],"active":[{"key":"LOG","commits":1}]},{"index":1,"date":"2026-05-19","month":5,"day":19,"weekday":"화요일","weekdayShort":"화","commits":1,"created":["Canvas"],"active":[{"key":"Canvas","commits":1}]},{"index":2,"date":"2026-05-21","month":5,"day":21,"weekday":"목요일","weekdayShort":"목","commits":1,"created":[],"active":[{"key":"Canvas","commits":1}]},{"index":3,"date":"2026-05-22","month":5,"day":22,"weekday":"금요일","weekdayShort":"금","commits":1,"created":[],"active":[{"key":"Canvas","commits":1}]},{"index":4,"date":"2026-05-23","month":5,"day":23,"weekday":"토요일","weekdayShort":"토","commits":3,"created":[],"active":[{"key":"Canvas","commits":3}]},{"index":5,"date":"2026-05-29","month":5,"day":29,"weekday":"금요일","weekdayShort":"금","commits":6,"created":["jini5098.github.io"],"active":[{"key":"Canvas","commits":4},{"key":"jini5098.github.io","commits":2}]},{"index":6,"date":"2026-05-30","month":5,"day":30,"weekday":"토요일","weekdayShort":"토","commits":7,"created":[],"active":[{"key":"Canvas","commits":5},{"key":"jini5098.github.io","commits":2}]},{"index":7,"date":"2026-05-31","month":5,"day":31,"weekday":"일요일","weekdayShort":"일","commits":12,"created":["shooter"],"active":[{"key":"Canvas","commits":10},{"key":"shooter","commits":2}]},{"index":8,"date":"2026-06-06","month":6,"day":6,"weekday":"토요일","weekdayShort":"토","commits":5,"created":["class.github.io"],"active":[{"key":"class.github.io","commits":5}]},{"index":9,"date":"2026-06-07","month":6,"day":7,"weekday":"일요일","weekdayShort":"일","commits":8,"created":[],"active":[{"key":"class.github.io","commits":8}]},{"index":10,"date":"2026-06-21","month":6,"day":21,"weekday":"일요일","weekdayShort":"일","commits":4,"created":["TED-BigData"],"active":[{"key":"TED-BigData","commits":4}]},{"index":11,"date":"2026-06-26","month":6,"day":26,"weekday":"금요일","weekdayShort":"금","commits":1,"created":[],"active":[{"key":"LOG","commits":1}]},{"index":12,"date":"2026-07-06","month":7,"day":6,"weekday":"월요일","weekdayShort":"월","commits":7,"created":["nexus-os"],"active":[{"key":"nexus-os","commits":7}]},{"index":13,"date":"2026-07-16","month":7,"day":16,"weekday":"목요일","weekdayShort":"목","commits":2,"created":[],"active":[{"key":"Canvas","commits":2}]},{"index":14,"date":"2026-08-10","month":8,"day":10,"weekday":"월요일","weekdayShort":"월","commits":3,"created":["Entry-Layer-Folders"],"active":[{"key":"Entry-Layer-Folders","commits":3}]},{"index":15,"date":"2026-09-06","month":9,"day":6,"weekday":"일요일","weekdayShort":"일","commits":3,"created":[],"active":[{"key":"Canvas","commits":3}]},{"index":16,"date":"2026-09-07","month":9,"day":7,"weekday":"월요일","weekdayShort":"월","commits":1,"created":[],"active":[{"key":"Canvas","commits":1}]},{"index":17,"date":"2026-09-08","month":9,"day":8,"weekday":"화요일","weekdayShort":"화","commits":1,"created":[],"active":[{"key":"Canvas","commits":1}]},{"index":18,"date":"2026-10-04","month":10,"day":4,"weekday":"일요일","weekdayShort":"일","commits":3,"created":["typo"],"active":[{"key":"typo","commits":2},{"key":"class.github.io","commits":1}]},{"index":19,"date":"2026-10-05","month":10,"day":5,"weekday":"월요일","weekdayShort":"월","commits":8,"created":[],"active":[{"key":"typo","commits":8}]},{"index":20,"date":"2026-10-06","month":10,"day":6,"weekday":"화요일","weekdayShort":"화","commits":3,"created":[],"active":[{"key":"typo","commits":3}]},{"index":21,"date":"2026-10-09","month":10,"day":9,"weekday":"금요일","weekdayShort":"금","commits":2,"created":[],"active":[{"key":"typo","commits":2}]},{"index":22,"date":"2026-10-13","month":10,"day":13,"weekday":"화요일","weekdayShort":"화","commits":7,"created":["-","jump"],"active":[{"key":"-","commits":5},{"key":"jump","commits":2}]},{"index":23,"date":"2026-10-14","month":10,"day":14,"weekday":"수요일","weekdayShort":"수","commits":6,"created":[],"active":[{"key":"-","commits":6}]},{"index":24,"date":"2026-10-28","month":10,"day":28,"weekday":"수요일","weekdayShort":"수","commits":3,"created":[],"active":[{"key":"typo","commits":2},{"key":"-","commits":1}]},{"index":25,"date":"2026-11-07","month":11,"day":7,"weekday":"토요일","weekdayShort":"토","commits":2,"created":[],"active":[{"key":"typo","commits":2}]},{"index":26,"date":"2026-11-08","month":11,"day":8,"weekday":"일요일","weekdayShort":"일","commits":1,"created":[],"active":[{"key":"typo","commits":1}]},{"index":27,"date":"2026-11-11","month":11,"day":11,"weekday":"수요일","weekdayShort":"수","commits":4,"created":[],"active":[{"key":"typo","commits":3},{"key":"-","commits":1}]},{"index":28,"date":"2026-11-14","month":11,"day":14,"weekday":"토요일","weekdayShort":"토","commits":3,"created":["gaman","chaebi"],"active":[{"key":"gaman","commits":2},{"key":"chaebi","commits":1}]},{"index":29,"date":"2026-11-15","month":11,"day":15,"weekday":"일요일","weekdayShort":"일","commits":2,"created":["pasta","bot"],"active":[{"key":"bot","commits":1},{"key":"pasta","commits":1}]},{"index":30,"date":"2026-11-17","month":11,"day":17,"weekday":"화요일","weekdayShort":"화","commits":5,"created":["song","toy","365"],"active":[{"key":"365","commits":2},{"key":"song","commits":2},{"key":"toy","commits":1}]},{"index":31,"date":"2026-11-19","month":11,"day":19,"weekday":"목요일","weekdayShort":"목","commits":1,"created":["chat"],"active":[{"key":"chat","commits":1}]},{"index":32,"date":"2026-11-21","month":11,"day":21,"weekday":"토요일","weekdayShort":"토","commits":22,"created":["file","with"],"active":[{"key":"with","commits":20},{"key":"file","commits":2}]},{"index":33,"date":"2026-11-22","month":11,"day":22,"weekday":"일요일","weekdayShort":"일","commits":5,"created":[],"active":[{"key":"with","commits":5}]},{"index":34,"date":"2026-11-23","month":11,"day":23,"weekday":"월요일","weekdayShort":"월","commits":9,"created":["play"],"active":[{"key":"with","commits":9}]},{"index":35,"date":"2026-11-25","month":11,"day":25,"weekday":"수요일","weekdayShort":"수","commits":2,"created":[],"active":[{"key":"play","commits":2}]},{"index":36,"date":"2026-12-01","month":12,"day":1,"weekday":"화요일","weekdayShort":"화","commits":2,"created":["riplune.github.io"],"active":[{"key":"riplune.github.io","commits":2}]},{"index":37,"date":"2026-12-05","month":12,"day":5,"weekday":"토요일","weekdayShort":"토","commits":19,"created":[],"active":[{"key":"riplune.github.io","commits":19}]},{"index":38,"date":"2026-12-06","month":12,"day":6,"weekday":"일요일","weekdayShort":"일","commits":4,"created":["sampler"],"active":[{"key":"bot","commits":1},{"key":"play","commits":1},{"key":"riplune.github.io","commits":1},{"key":"sampler","commits":1}]},{"index":39,"date":"2026-12-08","month":12,"day":8,"weekday":"화요일","weekdayShort":"화","commits":1,"created":[],"active":[{"key":"jini5098.github.io","commits":1}]},{"index":40,"date":"2026-12-09","month":12,"day":9,"weekday":"수요일","weekdayShort":"수","commits":34,"created":["jini5098"],"active":[{"key":"nexus-os","commits":4},{"key":"with","commits":4},{"key":"LOG","commits":2},{"key":"bot","commits":2},{"key":"file","commits":2},{"key":"jini5098.github.io","commits":2},{"key":"riplune.github.io","commits":2},{"key":"shooter","commits":2},{"key":"typo","commits":2},{"key":"-","commits":1},{"key":"365","commits":1},{"key":"Canvas","commits":1},{"key":"chaebi","commits":1},{"key":"class.github.io","commits":1},{"key":"gaman","commits":1},{"key":"jini5098","commits":1},{"key":"pasta","commits":1},{"key":"play","commits":1},{"key":"sampler","commits":1},{"key":"song","commits":1},{"key":"toy","commits":1}]},{"index":41,"date":"2026-12-10","month":12,"day":10,"weekday":"목요일","weekdayShort":"목","commits":43,"created":["spell-forge"],"active":[{"key":"with","commits":31},{"key":"spell-forge","commits":7},{"key":"365","commits":2},{"key":"Entry-Layer-Folders","commits":1},{"key":"shooter","commits":1},{"key":"toy","commits":1}]},{"index":42,"date":"2026-12-11","month":12,"day":11,"weekday":"금요일","weekdayShort":"금","commits":12,"created":[],"active":[{"key":"spell-forge","commits":5},{"key":"with","commits":5},{"key":"jini5098.github.io","commits":1},{"key":"nexus-os","commits":1}]},{"index":43,"date":"2026-12-12","month":12,"day":12,"weekday":"토요일","weekdayShort":"토","commits":11,"created":[],"active":[{"key":"spell-forge","commits":6},{"key":"with","commits":5}]},{"index":44,"date":"2026-12-13","month":12,"day":13,"weekday":"일요일","weekdayShort":"일","commits":25,"created":["food"],"active":[{"key":"with","commits":13},{"key":"spell-forge","commits":9},{"key":"food","commits":3}]},{"index":45,"date":"2026-12-14","month":12,"day":14,"weekday":"월요일","weekdayShort":"월","commits":19,"created":[],"active":[{"key":"with","commits":11},{"key":"spell-forge","commits":5},{"key":"typo","commits":2},{"key":"LOG","commits":1}]},{"index":46,"date":"2026-12-15","month":12,"day":15,"weekday":"화요일","weekdayShort":"화","commits":20,"created":[],"active":[{"key":"with","commits":13},{"key":"spell-forge","commits":4},{"key":"chaebi","commits":1},{"key":"play","commits":1},{"key":"sampler","commits":1}]},{"index":47,"date":"2026-12-16","month":12,"day":16,"weekday":"수요일","weekdayShort":"수","commits":20,"created":["shape-master"],"active":[{"key":"with","commits":14},{"key":"pasta","commits":2},{"key":"file","commits":1},{"key":"shape-master","commits":1},{"key":"song","commits":1},{"key":"spell-forge","commits":1}]},{"index":48,"date":"2026-12-17","month":12,"day":17,"weekday":"목요일","weekdayShort":"목","commits":15,"created":[],"active":[{"key":"with","commits":11},{"key":"bot","commits":1},{"key":"gaman","commits":1},{"key":"play","commits":1},{"key":"spell-forge","commits":1}]},{"index":49,"date":"2026-12-18","month":12,"day":18,"weekday":"금요일","weekdayShort":"금","commits":16,"created":[],"active":[{"key":"with","commits":11},{"key":"toy","commits":2},{"key":"365","commits":1},{"key":"spell-forge","commits":1},{"key":"typo","commits":1}]},{"index":50,"date":"2026-12-19","month":12,"day":19,"weekday":"토요일","weekdayShort":"토","commits":33,"created":["flux-arcade"],"active":[{"key":"with","commits":17},{"key":"flux-arcade","commits":13},{"key":"spell-forge","commits":3}]},{"index":51,"date":"2026-12-20","month":12,"day":20,"weekday":"일요일","weekdayShort":"일","commits":58,"created":["vitreo-island","money"],"active":[{"key":"with","commits":27},{"key":"spell-forge","commits":13},{"key":"flux-arcade","commits":8},{"key":"vitreo-island","commits":5},{"key":"money","commits":4},{"key":"food","commits":1}]},{"index":52,"date":"2026-12-21","month":12,"day":21,"weekday":"월요일","weekdayShort":"월","commits":39,"created":[],"active":[{"key":"with","commits":19},{"key":"spell-forge","commits":11},{"key":"flux-arcade","commits":3},{"key":"money","commits":3},{"key":"365","commits":1},{"key":"jini5098","commits":1},{"key":"jini5098.github.io","commits":1}]},{"index":53,"date":"2026-12-22","month":12,"day":22,"weekday":"화요일","weekdayShort":"화","commits":18,"created":[],"active":[{"key":"with","commits":9},{"key":"money","commits":3},{"key":"jini5098.github.io","commits":2},{"key":"spell-forge","commits":2},{"key":"365","commits":1},{"key":"jini5098","commits":1}]},{"index":54,"date":"2026-12-23","month":12,"day":23,"weekday":"수요일","weekdayShort":"수","commits":18,"created":[],"active":[{"key":"with","commits":11},{"key":"-","commits":3},{"key":"365","commits":2},{"key":"flux-arcade","commits":1},{"key":"shape-master","commits":1}]},{"index":55,"date":"2026-12-24","month":12,"day":24,"weekday":"목요일","weekdayShort":"목","commits":27,"created":[],"active":[{"key":"with","commits":17},{"key":"365","commits":2},{"key":"-","commits":1},{"key":"flux-arcade","commits":1},{"key":"food","commits":1},{"key":"jini5098.github.io","commits":1},{"key":"jump","commits":1},{"key":"nexus-os","commits":1},{"key":"shape-master","commits":1},{"key":"typo","commits":1}]},{"index":56,"date":"2026-12-25","month":12,"day":25,"weekday":"금요일","weekdayShort":"금","commits":23,"created":["shadow","vector"],"active":[{"key":"with","commits":15},{"key":"vector","commits":4},{"key":"money","commits":2},{"key":"riplune.github.io","commits":1},{"key":"shadow","commits":1}]},{"index":57,"date":"2026-12-26","month":12,"day":26,"weekday":"토요일","weekdayShort":"토","commits":11,"created":[],"active":[{"key":"with","commits":10},{"key":"vector","commits":1}]}],"categories":[{"key":"game","name":"게임·아케이드","color":"#3FF5C6","count":8,"pct":24.2,"keys":["-","flux-arcade","money","pasta","play","shooter","spell-forge","toy"]},{"key":"ai","name":"AI·실험","color":"#A78BFA","count":3,"pct":9.1,"keys":["chat","TED-BigData","vector"]},{"key":"creative","name":"타이포·창작","color":"#FF6B81","count":4,"pct":12.1,"keys":["Canvas","jump","shadow","typo"]},{"key":"life","name":"일상·유틸","color":"#FFC44D","count":8,"pct":24.2,"keys":["365","chaebi","file","food","gaman","sampler","song","with"]},{"key":"school","name":"학교·커뮤니티","color":"#5FD0F5","count":6,"pct":18.2,"keys":["bot","class.github.io","Entry-Layer-Folders","LOG","shape-master","riplune.github.io"]},{"key":"infra","name":"인프라·도구","color":"#8B9CFF","count":4,"pct":12.1,"keys":["jini5098","jini5098.github.io","nexus-os","vitreo-island"]}],"languages":{"rows":[{"name":"HTML","repos":24,"reposPct":72.7,"bytes":5460840,"bytesPct":59.9,"bytesText":"5.21 MB"},{"name":"JavaScript","repos":5,"reposPct":15.2,"bytes":1590248,"bytesPct":17.4,"bytesText":"1.52 MB"},{"name":"Python","repos":2,"reposPct":6.1,"bytes":176313,"bytesPct":1.9,"bytesText":"172 KB"},{"name":"없음","repos":1,"reposPct":3.0,"bytes":0,"bytesPct":0.0,"bytesText":"0 B"},{"name":"Kotlin","repos":1,"reposPct":3.0,"bytes":1651171,"bytesPct":18.1,"bytesText":"1.57 MB"},{"name":"기타","repos":0,"reposPct":0,"bytes":239798,"bytesPct":2.6,"bytesText":"234 KB"}],"totalBytes":9118370},"biggest":[{"key":"shadow","title":"그림자 조각","sizeText":"2.01 MB","size":2102530,"commits":1},{"key":"vitreo-island","title":"Vitreo Island","sizeText":"1.71 MB","size":1792454,"commits":5},{"key":"bot","title":"로봇뚝딱","sizeText":"813 KB","size":832919,"commits":5},{"key":"flux-arcade","title":"FLUX ARCADE","sizeText":"714 KB","size":730952,"commits":26},{"key":"money","title":"GOLDEN FELT","sizeText":"702 KB","size":718899,"commits":12}],"gems":[{"key":"jump","title":"선물이 도착했어요","sizeText":"13.6 KB","size":13931,"commits":3},{"key":"chat","title":"톡반장 — 우리 반 카카오톡 AI 봇","sizeText":"13.7 KB","size":14065,"commits":1},{"key":"LOG","title":"LOG — 여행 영어","sizeText":"29.4 KB","size":30092,"commits":5}],"signature":["spell-forge","flux-arcade","shadow","vector","riplune.github.io","typo"],"recent":{"start":"2026-12-19","end":"2026-12-26","commits":227,"days":8,"created":["flux-arcade","money","shadow","vector","vitreo-island"],"row":[{"date":"2026-12-19","weekday":"토","commits":33,"created":["flux-arcade"],"active":[{"key":"with","commits":17},{"key":"flux-arcade","commits":13},{"key":"spell-forge","commits":3}]},{"date":"2026-12-20","weekday":"일","commits":58,"created":["vitreo-island","money"],"active":[{"key":"with","commits":27},{"key":"spell-forge","commits":13},{"key":"flux-arcade","commits":8},{"key":"vitreo-island","commits":5},{"key":"money","commits":4},{"key":"food","commits":1}]},{"date":"2026-12-21","weekday":"월","commits":39,"created":[],"active":[{"key":"with","commits":19},{"key":"spell-forge","commits":11},{"key":"flux-arcade","commits":3},{"key":"money","commits":3},{"key":"365","commits":1},{"key":"jini5098","commits":1},{"key":"jini5098.github.io","commits":1}]},{"date":"2026-12-22","weekday":"화","commits":18,"created":[],"active":[{"key":"with","commits":9},{"key":"money","commits":3},{"key":"jini5098.github.io","commits":2},{"key":"spell-forge","commits":2},{"key":"365","commits":1},{"key":"jini5098","commits":1}]},{"date":"2026-12-23","weekday":"수","commits":18,"created":[],"active":[{"key":"with","commits":11},{"key":"-","commits":3},{"key":"365","commits":2},{"key":"flux-arcade","commits":1},{"key":"shape-master","commits":1}]},{"date":"2026-12-24","weekday":"목","commits":27,"created":[],"active":[{"key":"with","commits":17},{"key":"365","commits":2},{"key":"-","commits":1},{"key":"flux-arcade","commits":1},{"key":"food","commits":1},{"key":"jini5098.github.io","commits":1},{"key":"jump","commits":1},{"key":"nexus-os","commits":1},{"key":"shape-master","commits":1},{"key":"typo","commits":1}]},{"date":"2026-12-25","weekday":"금","commits":23,"created":["shadow","vector"],"active":[{"key":"with","commits":15},{"key":"vector","commits":4},{"key":"money","commits":2},{"key":"riplune.github.io","commits":1},{"key":"shadow","commits":1}]},{"date":"2026-12-26","weekday":"토","commits":11,"created":[],"active":[{"key":"with","commits":10},{"key":"vector","commits":1}]}]},"repos":[{"key":"vector","name":"vector","owner":"jini5098","full":"jini5098/vector","title":"Vector - 자라는 AI","desc":"혼자 답할수록 자라는 AI, 'API입니다' 모드","story":"'API입니다' 모드로 피클과 협동하거나, 피클이 없을 땐 Gemini가 바로 답하는 AI. 혼자 답한 비율과 개념 지도가 대화할수록 자라요.","category":"ai","state":"live","live":true,"pwa":false,"url":"https://jini5098.github.io/vector/","github":"https://github.com/jini5098/vector","lang":"HTML","langs":{"HTML":70495},"size":70495,"sizeText":"68.8 KB","created":"2026-12-25T19:59:46+09:00","createdDate":"2026-12-25","createdTime":"19:59","createdWeekday":"금요일","pushed":"2026-12-26T00:21:28+09:00","pushedDate":"2026-12-26","pushedTime":"00:21","commits":5,"firstCommit":"2026-12-25T20:00:09+09:00","lastCommit":"2026-12-26T00:21:27+09:00","firstCommitDate":"2026-12-25","lastCommitDate":"2026-12-26","signature":true,"sigLine":"혼자 답할수록 자라는 AI, 'API입니다' 모드"},{"key":"shadow","name":"shadow","owner":"jini5098","full":"jini5098/shadow","title":"그림자 조각","desc":"조각을 돌려 그림자로 읽는 비밀 편지","story":"글자를 비틀린 3D 조각에 숨겨 비밀 편지로 보내는 사이트. 받은 사람이 조각을 돌려 각도를 맞추면 그림자에 글자가 나타나요.","category":"creative","state":"live","live":true,"pwa":false,"url":"https://jini5098.github.io/shadow/","github":"https://github.com/jini5098/shadow","lang":"HTML","langs":{"HTML":2102530},"size":2102530,"sizeText":"2.01 MB","created":"2026-12-25T18:58:06+09:00","createdDate":"2026-12-25","createdTime":"18:58","createdWeekday":"금요일","pushed":"2026-12-25T18:59:01+09:00","pushedDate":"2026-12-25","pushedTime":"18:59","commits":1,"firstCommit":"2026-12-25T18:59:00+09:00","lastCommit":"2026-12-25T18:59:00+09:00","firstCommitDate":"2026-12-25","lastCommitDate":"2026-12-25","signature":true,"sigLine":"조각을 돌려 그림자로 편지를 읽는, 2.01MB 한 방"},{"key":"money","name":"money","owner":"jini5098","full":"jini5098/money","title":"GOLDEN FELT","desc":"진짜 돈 아닌 게임용 코인, 가짜 칩 카지노 라운지","story":"슬롯·블랙잭·크래시·플링코·지뢰찾기까지, 게임용 코인으로 노는 가짜 칩 카지노. 라운지 뒤편 \"뒷방\"에서 코인을 직접 찍어 내요.","category":"game","state":"live","live":true,"pwa":true,"url":"https://jini5098.github.io/money/","github":"https://github.com/jini5098/money","lang":"HTML","langs":{"HTML":715902,"JavaScript":2997},"size":718899,"sizeText":"702 KB","created":"2026-12-20T19:19:04+09:00","createdDate":"2026-12-20","createdTime":"19:19","createdWeekday":"일요일","pushed":"2026-12-25T14:15:59+09:00","pushedDate":"2026-12-25","pushedTime":"14:15","commits":12,"firstCommit":"2026-12-20T19:58:09+09:00","lastCommit":"2026-12-25T14:15:58+09:00","firstCommitDate":"2026-12-20","lastCommitDate":"2026-12-25","signature":false,"sigLine":null},{"key":"vitreo-island","name":"vitreo-island","owner":"jini5098","full":"jini5098/vitreo-island","title":"Vitreo Island","desc":"Vitreo 런처 + 다이내믹 아일랜드 안드로이드 빌드","story":"Vitreo 런처와 다이내믹 아일랜드 엔진을 하나의 APK로 합친 안드로이드 커뮤니티 빌드. 볼륨 바와 버즈·워치 연결 팝업을 더했어요.","category":"infra","state":"tool","live":false,"pwa":false,"url":null,"github":"https://github.com/jini5098/vitreo-island","lang":"Kotlin","langs":{"Kotlin":1651171,"Python":130731,"Java":5561,"AIDL":3570,"Shell":1421},"size":1792454,"sizeText":"1.71 MB","created":"2026-12-20T10:08:05+09:00","createdDate":"2026-12-20","createdTime":"10:08","createdWeekday":"일요일","pushed":"2026-12-20T10:18:11+09:00","pushedDate":"2026-12-20","pushedTime":"10:18","commits":5,"firstCommit":"2026-12-20T10:09:07+09:00","lastCommit":"2026-12-20T10:18:04+09:00","firstCommitDate":"2026-12-20","lastCommitDate":"2026-12-20","signature":false,"sigLine":null},{"key":"flux-arcade","name":"flux-arcade","owner":"jini5098","full":"jini5098/flux-arcade","title":"FLUX ARCADE","desc":"12종 네온 PWA 아케이드","story":"CHRONO ECHO부터 연쇄 퍼즐·리듬·타워디펜스까지, 12종 네온 아케이드를 한곳에 담은 PWA. 오프라인에서도 돌아가고 트로피 18개에 도전해요.","category":"game","state":"live","live":true,"pwa":true,"url":"https://jini5098.github.io/flux-arcade/","github":"https://github.com/jini5098/flux-arcade","lang":"JavaScript","langs":{"JavaScript":598371,"CSS":125394,"HTML":7187},"size":730952,"sizeText":"714 KB","created":"2026-12-19T19:09:58+09:00","createdDate":"2026-12-19","createdTime":"19:09","createdWeekday":"토요일","pushed":"2026-12-24T01:14:04+09:00","pushedDate":"2026-12-24","pushedTime":"01:14","commits":26,"firstCommit":"2026-12-19T19:18:46+09:00","lastCommit":"2026-12-24T01:14:03+09:00","firstCommitDate":"2026-12-19","lastCommitDate":"2026-12-24","signature":true,"sigLine":"CHRONO ECHO부터 12종 네온 게임을 한곳에 담은 PWA"},{"key":"shape-master","name":"shape-master","owner":"jini5098","full":"jini5098/shape-master","title":"원기둥·원뿔·구 마스터","desc":"초6 수학 6단원 개념 정리 + 시험 대비 17문항","story":"원기둥·원뿔·구를 직접 돌려 보고, 핵심 개념 정리와 시험 빈출 17문항으로 마스터하는 수학 학습 페이지.","category":"school","state":"live","live":true,"pwa":true,"url":"https://jini5098.github.io/shape-master/","github":"https://github.com/jini5098/shape-master","lang":"HTML","langs":{"HTML":54670},"size":54670,"sizeText":"53.4 KB","created":"2026-12-16T21:35:21+09:00","createdDate":"2026-12-16","createdTime":"21:35","createdWeekday":"수요일","pushed":"2026-12-24T00:00:49+09:00","pushedDate":"2026-12-24","pushedTime":"00:00","commits":3,"firstCommit":"2026-12-16T21:35:31+09:00","lastCommit":"2026-12-24T00:00:48+09:00","firstCommitDate":"2026-12-16","lastCommitDate":"2026-12-24","signature":false,"sigLine":null},{"key":"food","name":"food","owner":"jini5098","full":"jini5098/food","title":"쾌변을 위해","desc":"먹은 음식으로 장 리듬과 쾌변 예보","story":"먹은 음식 사진으로 언제 \"신호\"가 올지 알려 주는 재미용 예보. 가입 없이 무료로 써요.","category":"life","state":"live","live":true,"pwa":true,"url":"https://jini5098.github.io/food/","github":"https://github.com/jini5098/food","lang":"HTML","langs":{"HTML":79248,"JavaScript":803},"size":80051,"sizeText":"78.2 KB","created":"2026-12-13T12:50:10+09:00","createdDate":"2026-12-13","createdTime":"12:50","createdWeekday":"일요일","pushed":"2026-12-24T01:14:05+09:00","pushedDate":"2026-12-24","pushedTime":"01:14","commits":5,"firstCommit":"2026-12-13T12:50:42+09:00","lastCommit":"2026-12-24T01:14:04+09:00","firstCommitDate":"2026-12-13","lastCommitDate":"2026-12-24","signature":false,"sigLine":null},{"key":"spell-forge","name":"spell-forge","owner":"jini5098","full":"jini5098/spell-forge","title":"스펠 포지 · SPELL FORGE","desc":"부품을 조합해 나만의 마법을 만드는 뱀서라이트 아케이드","story":"코어·속성·룬을 조합해 나만의 마법을 벼려 싸우는 모바일 뱀서라이트. 도감과 업적, 4개 구역과 엔드리스를 갖추고 v64까지 다듬었어요.","category":"game","state":"live","live":true,"pwa":false,"url":"https://jini5098.github.io/spell-forge/","github":"https://github.com/jini5098/spell-forge","lang":"HTML","langs":{"HTML":431516},"size":431516,"sizeText":"421 KB","created":"2026-12-10T18:50:23+09:00","createdDate":"2026-12-10","createdTime":"18:50","createdWeekday":"목요일","pushed":"2026-12-22T18:26:46+09:00","pushedDate":"2026-12-22","pushedTime":"18:26","commits":68,"firstCommit":"2026-12-10T18:49:39+09:00","lastCommit":"2026-12-22T18:26:45+09:00","firstCommitDate":"2026-12-10","lastCommitDate":"2026-12-22","signature":true,"sigLine":"부품을 조합해 나만의 마법을 만드는 모바일 뱀서라이트, v64"},{"key":"jini5098","name":"jini5098","owner":"jini5098","full":"jini5098/jini5098","title":"프로필 README","desc":"GitHub 프로필 자기소개","story":"\"브라우저에서 바로 켜지는 앱과 게임을 만들어요\"라고 적어 둔 프로필. 작업실로 가는 링크와 사용하는 도구를 소개해요.","category":"infra","state":"tool","live":false,"pwa":false,"url":null,"github":"https://github.com/jini5098/jini5098","lang":null,"langs":{},"size":0,"sizeText":"0 B","created":"2026-12-09T07:46:49+09:00","createdDate":"2026-12-09","createdTime":"07:46","createdWeekday":"수요일","pushed":"2026-12-22T18:39:17+09:00","pushedDate":"2026-12-22","pushedTime":"18:39","commits":3,"firstCommit":"2026-12-09T07:47:07+09:00","lastCommit":"2026-12-22T18:39:16+09:00","firstCommitDate":"2026-12-09","lastCommitDate":"2026-12-22","signature":false,"sigLine":null},{"key":"sampler","name":"sampler","owner":"jini5098","full":"jini5098/sampler","title":"9패드 송메이커","desc":"46종 악기·16스텝 시퀀서 웹 샘플러","story":"46종 악기와 16스텝 시퀀서, 마스터 이펙트를 담은 웹 샘플러. 기능별로 모듈을 나눠 만든 버전이에요.","category":"life","state":"live","live":true,"pwa":false,"url":"https://jini5098.github.io/sampler/","github":"https://github.com/jini5098/sampler","lang":"JavaScript","langs":{"JavaScript":79641,"CSS":21650,"HTML":7765},"size":109056,"sizeText":"106 KB","created":"2026-12-06T11:32:33+09:00","createdDate":"2026-12-06","createdTime":"11:32","createdWeekday":"일요일","pushed":"2026-12-15T14:40:10+09:00","pushedDate":"2026-12-15","pushedTime":"14:40","commits":3,"firstCommit":"2026-12-06T09:47:10+09:00","lastCommit":"2026-12-15T09:54:44+09:00","firstCommitDate":"2026-12-06","lastCommitDate":"2026-12-15","signature":false,"sigLine":null},{"key":"riplune.github.io","name":"riplune.github.io","owner":"riplune","full":"riplune/riplune.github.io","title":"리플룬 Riplune","desc":"모두가 함께 키우는 빛의 생명체","story":"이곳에 오는 모두가 빛으로 된 아이 하나를 함께 키우는 웹 앱. 매일 먹이를 주고 하루 한 번 투표로 아이의 모습을 정해요.","category":"school","state":"live","live":true,"pwa":true,"url":"https://riplune.github.io/","github":"https://github.com/riplune/riplune.github.io","lang":"HTML","langs":{"HTML":325853,"JavaScript":1305},"size":327158,"sizeText":"319 KB","created":"2026-12-01T16:42:03+09:00","createdDate":"2026-12-01","createdTime":"16:42","createdWeekday":"화요일","pushed":"2026-12-25T11:45:28+09:00","pushedDate":"2026-12-25","pushedTime":"11:45","commits":25,"firstCommit":"2026-12-01T16:42:05+09:00","lastCommit":"2026-12-25T11:45:28+09:00","firstCommitDate":"2026-12-01","lastCommitDate":"2026-12-25","signature":true,"sigLine":"모두가 빛의 생명체 하나를 함께 키우는 웹 앱"},{"key":"play","name":"play","owner":"jini5098","full":"jini5098/play","title":"PITCH 11 · AI 풋볼 클럽","desc":"AI 축구 클럽 — 선수 영입·전술·강화학습 팀 AI","story":"선수 영입부터 전술, 경기 운영까지 직접 맡는 축구 클럽 게임. 상대 팀 AI가 강화학습으로 움직여요.","category":"game","state":"live","live":true,"pwa":true,"url":"https://jini5098.github.io/play/","github":"https://github.com/jini5098/play","lang":"HTML","langs":{"HTML":190294,"JavaScript":1454},"size":191748,"sizeText":"187 KB","created":"2026-11-23T14:16:48+09:00","createdDate":"2026-11-23","createdTime":"14:16","createdWeekday":"월요일","pushed":"2026-12-18T14:36:22+09:00","pushedDate":"2026-12-18","pushedTime":"14:36","commits":6,"firstCommit":"2026-11-25T09:39:02+09:00","lastCommit":"2026-12-17T13:03:56+09:00","firstCommitDate":"2026-11-25","lastCommitDate":"2026-12-17","signature":false,"sigLine":null},{"key":"with","name":"with","owner":"jini5098","full":"jini5098/with","title":"나란히 — 오늘의 기록","desc":"하루 한 줄을 적는 브라우저 일기장","story":"하루 한 줄을 적고 지난 날들과 나란히 놓고 보는 브라우저 일기장. 기록은 JSON으로 내보내 백업할 수 있어요.","category":"life","state":"live","live":true,"pwa":true,"url":"https://jini5098.github.io/with/","github":"https://github.com/jini5098/with","lang":"HTML","langs":{"HTML":29308,"JavaScript":1256},"size":30564,"sizeText":"29.8 KB","created":"2026-11-21T14:49:34+09:00","createdDate":"2026-11-21","createdTime":"14:49","createdWeekday":"토요일","pushed":"2026-12-26T16:53:39+09:00","pushedDate":"2026-12-26","pushedTime":"16:53","commits":277,"firstCommit":"2026-11-21T14:49:50+09:00","lastCommit":"2026-12-26T16:53:38+09:00","firstCommitDate":"2026-11-21","lastCommitDate":"2026-12-26","signature":false,"sigLine":null},{"key":"file","name":"file","owner":"jini5098","full":"jini5098/file","title":"동글 변환기","desc":"우클릭 한 번으로 파일 변환","story":"파일을 우클릭하면 둘레에 동그라미가 떠서 그 자리에서 형식을 바꿔 주는 윈도우 도구. 올리고 기다리고 다시 받는 일이 없어요.","category":"life","state":"live","live":true,"pwa":false,"url":"https://jini5098.github.io/file/","github":"https://github.com/jini5098/file","lang":"JavaScript","langs":{"JavaScript":24420,"HTML":6560,"AutoHotkey":1590},"size":32570,"sizeText":"31.8 KB","created":"2026-11-21T13:20:12+09:00","createdDate":"2026-11-21","createdTime":"13:20","createdWeekday":"토요일","pushed":"2026-12-16T13:46:40+09:00","pushedDate":"2026-12-16","pushedTime":"13:46","commits":5,"firstCommit":"2026-11-21T13:20:47+09:00","lastCommit":"2026-12-16T13:03:31+09:00","firstCommitDate":"2026-11-21","lastCommitDate":"2026-12-16","signature":false,"sigLine":null},{"key":"chat","name":"chat","owner":"jini5098","full":"jini5098/chat","title":"톡반장 — 우리 반 카카오톡 AI 봇","desc":"급식·시간표를 알려 주는 Python(Flask) 봇","story":"한 학급의 카카오톡 AI 봇 \"톡반장\". 나이스 급식·시간표를 알려 주고 Gemini와 대화해요. 웹 페이지 없이 GitHub에만 있는 저장소예요.","category":"ai","state":"tool","live":false,"pwa":false,"url":null,"github":"https://github.com/jini5098/chat","lang":"Python","langs":{"Python":14065},"size":14065,"sizeText":"13.7 KB","created":"2026-11-19T18:17:07+09:00","createdDate":"2026-11-19","createdTime":"18:17","createdWeekday":"목요일","pushed":"2026-11-19T18:18:00+09:00","pushedDate":"2026-11-19","pushedTime":"18:18","commits":1,"firstCommit":"2026-11-19T18:17:59+09:00","lastCommit":"2026-11-19T18:17:59+09:00","firstCommitDate":"2026-11-19","lastCommitDate":"2026-11-19","signature":false,"sigLine":null},{"key":"365","name":"365","owner":"jini5098","full":"jini5098/365","title":"감정 날씨 일기","desc":"오늘 마음 날씨를 달력에 채우는 감정 일기","story":"오늘 마음의 날씨를 하나 골라 달력에 채우는 감정 일기. 140자 메모와 달력 내보내기까지, 365일을 모으는 게 목표예요.","category":"life","state":"live","live":true,"pwa":true,"url":"https://jini5098.github.io/365/","github":"https://github.com/jini5098/365","lang":"HTML","langs":{"HTML":45677},"size":45677,"sizeText":"44.6 KB","created":"2026-11-17T18:27:24+09:00","createdDate":"2026-11-17","createdTime":"18:27","createdWeekday":"화요일","pushed":"2026-12-24T18:42:07+09:00","pushedDate":"2026-12-24","pushedTime":"18:42","commits":12,"firstCommit":"2026-11-17T18:27:38+09:00","lastCommit":"2026-12-24T18:42:07+09:00","firstCommitDate":"2026-11-17","lastCommitDate":"2026-12-24","signature":false,"sigLine":null},{"key":"toy","name":"toy","owner":"jini5098","full":"jini5098/toy","title":"심심정원","desc":"모래정원·색 팔레트·무한 미로","story":"모래정원·색 팔레트·무한 미로를 한데 모아 둔 작은 놀이터. 심심할 때 5분만 들르기 좋아요.","category":"game","state":"live","live":true,"pwa":false,"url":"https://jini5098.github.io/toy/","github":"https://github.com/jini5098/toy","lang":"HTML","langs":{"HTML":87324},"size":87324,"sizeText":"85.3 KB","created":"2026-11-17T18:26:30+09:00","createdDate":"2026-11-17","createdTime":"18:26","createdWeekday":"화요일","pushed":"2026-12-18T14:39:38+09:00","pushedDate":"2026-12-18","pushedTime":"14:39","commits":5,"firstCommit":"2026-11-17T18:26:54+09:00","lastCommit":"2026-12-18T14:39:37+09:00","firstCommitDate":"2026-11-17","lastCommitDate":"2026-12-18","signature":false,"sigLine":null},{"key":"song","name":"song","owner":"jini5098","full":"jini5098/song","title":"손맛 샘플러","desc":"손가락으로 두드리는 드럼 패드","story":"손가락으로 두드리는 드럼 패드. 드럼킷과 멜로딕 패드, 녹음과 루프 재생, 템포 조절까지 들어 있어요.","category":"life","state":"live","live":true,"pwa":false,"url":"https://jini5098.github.io/song/","github":"https://github.com/jini5098/song","lang":"HTML","langs":{"HTML":29825},"size":29825,"sizeText":"29.1 KB","created":"2026-11-17T18:24:48+09:00","createdDate":"2026-11-17","createdTime":"18:24","createdWeekday":"화요일","pushed":"2026-12-16T11:31:26+09:00","pushedDate":"2026-12-16","pushedTime":"11:31","commits":4,"firstCommit":"2026-11-17T18:25:14+09:00","lastCommit":"2026-12-16T09:14:09+09:00","firstCommitDate":"2026-11-17","lastCommitDate":"2026-12-16","signature":false,"sigLine":null},{"key":"bot","name":"bot","owner":"jini5098","full":"jini5098/bot","title":"로봇뚝딱","desc":"블록 코딩으로 3D 로봇 조립","story":"블록 코딩으로 3D 로봇을 조립하고 움직여 보는 어린이 코딩 작업장. Blockly와 three.js로 저장소 안에서 바로 돌아가요.","category":"school","state":"live","live":true,"pwa":false,"url":"https://jini5098.github.io/bot/","github":"https://github.com/jini5098/bot","lang":"JavaScript","langs":{"JavaScript":804845,"CSS":23890,"HTML":4184},"size":832919,"sizeText":"813 KB","created":"2026-11-15T20:37:42+09:00","createdDate":"2026-11-15","createdTime":"20:37","createdWeekday":"일요일","pushed":"2026-12-17T09:40:33+09:00","pushedDate":"2026-12-17","pushedTime":"09:40","commits":5,"firstCommit":"2026-11-15T20:43:52+09:00","lastCommit":"2026-12-17T09:19:06+09:00","firstCommitDate":"2026-11-15","lastCommitDate":"2026-12-17","signature":false,"sigLine":null},{"key":"pasta","name":"pasta","owner":"jini5098","full":"jini5098/pasta","title":"파스타 마피아","desc":"숨은 먹물파스타를 찾는 추리 파티 게임","story":"접시 사이에 숨은 먹물파스타를 찾아내는 추리 파티 게임. 규칙을 스스로 배우는 봇과 1인 플레이도 할 수 있어요.","category":"game","state":"live","live":true,"pwa":false,"url":"https://jini5098.github.io/pasta/","github":"https://github.com/jini5098/pasta","lang":"HTML","langs":{"HTML":42299},"size":42299,"sizeText":"41.3 KB","created":"2026-11-15T12:50:57+09:00","createdDate":"2026-11-15","createdTime":"12:50","createdWeekday":"일요일","pushed":"2026-12-16T11:41:56+09:00","pushedDate":"2026-12-16","pushedTime":"11:41","commits":4,"firstCommit":"2026-11-15T12:52:54+09:00","lastCommit":"2026-12-16T11:41:54+09:00","firstCommitDate":"2026-11-15","lastCommitDate":"2026-12-16","signature":false,"sigLine":null},{"key":"chaebi","name":"chaebi","owner":"jini5098","full":"jini5098/chaebi","title":"오늘채비","desc":"오늘 날씨·추천 옷·챙길 것을 한 번에","story":"열면 바로 오늘 날씨와 시간대별 예보, 추천 옷, 챙길 것을 알려 주는 생활 앱. 소리로도 읽어 주고 \"가만\"과 연동돼요.","category":"life","state":"live","live":true,"pwa":false,"url":"https://jini5098.github.io/chaebi/","github":"https://github.com/jini5098/chaebi","lang":"HTML","langs":{"HTML":28903},"size":28903,"sizeText":"28.2 KB","created":"2026-11-14T18:08:41+09:00","createdDate":"2026-11-14","createdTime":"18:08","createdWeekday":"토요일","pushed":"2026-12-15T14:39:41+09:00","pushedDate":"2026-12-15","pushedTime":"14:39","commits":3,"firstCommit":"2026-11-14T18:09:11+09:00","lastCommit":"2026-12-15T09:14:02+09:00","firstCommitDate":"2026-11-14","lastCommitDate":"2026-12-15","signature":false,"sigLine":null},{"key":"gaman","name":"gaman","owner":"jini5098","full":"jini5098/gaman","title":"가만","desc":"창가에서 자라는 식물, 진짜 날씨와 차분한 음악","story":"가만히 두어도 창가에서 자라는 식물. 진짜 날씨를 받아 자라고 차분한 음악이 흘러요.","category":"life","state":"live","live":true,"pwa":false,"url":"https://jini5098.github.io/gaman/","github":"https://github.com/jini5098/gaman","lang":"HTML","langs":{"HTML":76223},"size":76223,"sizeText":"74.4 KB","created":"2026-11-14T17:19:55+09:00","createdDate":"2026-11-14","createdTime":"17:19","createdWeekday":"토요일","pushed":"2026-12-18T14:36:16+09:00","pushedDate":"2026-12-18","pushedTime":"14:36","commits":4,"firstCommit":"2026-11-14T17:21:05+09:00","lastCommit":"2026-12-17T09:53:22+09:00","firstCommitDate":"2026-11-14","lastCommitDate":"2026-12-17","signature":false,"sigLine":null},{"key":"jump","name":"jump","owner":"jini5098","full":"jini5098/jump","title":"선물이 도착했어요","desc":"친구에게 보내는 깜짝 장난 페이지","story":"친구에게 보내는 깜짝 장난 페이지. \"선물 열기\"를 누르면 가짜 해킹 화면이 지나가고 \"속았지?!\"로 끝나요.","category":"creative","state":"live","live":true,"pwa":false,"url":"https://jini5098.github.io/jump/","github":"https://github.com/jini5098/jump","lang":"HTML","langs":{"HTML":13931},"size":13931,"sizeText":"13.6 KB","created":"2026-10-13T18:28:15+09:00","createdDate":"2026-10-13","createdTime":"18:28","createdWeekday":"화요일","pushed":"2026-12-24T03:12:20+09:00","pushedDate":"2026-12-24","pushedTime":"03:12","commits":3,"firstCommit":"2026-10-13T18:28:37+09:00","lastCommit":"2026-12-24T03:12:19+09:00","firstCommitDate":"2026-10-13","lastCommitDate":"2026-12-24","signature":false,"sigLine":null},{"key":"-","name":"-","owner":"jini5098","full":"jini5098/-","title":"플레이존 — 종료 안내","desc":"미니게임 천국이었던 사이트, 12월 23일 운영 종료","story":"미니게임 모음 \"플레이존 — 미니게임 천국\"으로 출발한 사이트. 2026년 12월 23일 운영을 마치고 지금은 종료 안내만 남아 있어요.","category":"game","state":"closed","live":true,"pwa":false,"url":"https://jini5098.github.io/-/","github":"https://github.com/jini5098/-","lang":"HTML","langs":{"HTML":151857},"size":151857,"sizeText":"148 KB","created":"2026-10-13T18:26:25+09:00","createdDate":"2026-10-13","createdTime":"18:26","createdWeekday":"화요일","pushed":"2026-12-24T03:12:18+09:00","pushedDate":"2026-12-24","pushedTime":"03:12","commits":18,"firstCommit":"2026-10-13T18:26:56+09:00","lastCommit":"2026-12-24T03:12:17+09:00","firstCommitDate":"2026-10-13","lastCommitDate":"2026-12-24","signature":false,"sigLine":null},{"key":"typo","name":"typo","owner":"jini5098","full":"jini5098/typo","title":"타이포 스튜디오","desc":"엔트리 타이포그래피 제작기","story":"엔트리 타이포그래피를 블록으로 조립하고 .ent 파일로 바로 내보내는 제작 도구. 엔트리 창작자를 위한 타이포 제작기예요.","category":"creative","state":"live","live":true,"pwa":true,"url":"https://jini5098.github.io/typo/","github":"https://github.com/jini5098/typo","lang":"HTML","langs":{"HTML":543790,"JavaScript":1578},"size":545368,"sizeText":"533 KB","created":"2026-10-04T17:57:03+09:00","createdDate":"2026-10-04","createdTime":"17:57","createdWeekday":"일요일","pushed":"2026-12-24T02:12:37+09:00","pushedDate":"2026-12-24","pushedTime":"02:12","commits":29,"firstCommit":"2026-10-04T17:57:30+09:00","lastCommit":"2026-12-24T02:12:36+09:00","firstCommitDate":"2026-10-04","lastCommitDate":"2026-12-24","signature":true,"sigLine":"엔트리 타이포그래피를 블록으로 조립하는 스튜디오"},{"key":"Entry-Layer-Folders","name":"Entry-Layer-Folders","owner":"jini5098","full":"jini5098/Entry-Layer-Folders","title":"Entry Layer Folders","desc":"엔트리 오브젝트 칸 다중 선택·접이식 그룹 폴더 확장","story":"엔트리 작품 만들기의 오브젝트 칸에 다중 선택과 접이식 그룹 폴더를 더하는 확장 프로그램. 그룹을 JSON으로 내보내고 불러올 수 있어요.","category":"school","state":"tool","live":false,"pwa":false,"url":null,"github":"https://github.com/jini5098/Entry-Layer-Folders","lang":"JavaScript","langs":{"JavaScript":58851,"Python":24013,"HTML":16124,"CSS":15088},"size":114076,"sizeText":"111 KB","created":"2026-08-10T11:00:44+09:00","createdDate":"2026-08-10","createdTime":"11:00","createdWeekday":"월요일","pushed":"2026-12-10T14:41:33+09:00","pushedDate":"2026-12-10","pushedTime":"14:41","commits":4,"firstCommit":"2026-08-10T11:02:36+09:00","lastCommit":"2026-12-10T10:52:10+09:00","firstCommitDate":"2026-08-10","lastCommitDate":"2026-12-10","signature":false,"sigLine":null},{"key":"nexus-os","name":"nexus-os","owner":"jini5098","full":"jini5098/nexus-os","title":"NEXUS Tablet OS","desc":"브라우저에서 켜는 가상 태블릿 OS","story":"브라우저 안에서 켜지는 가상 태블릿 운영체제. AI·음악·카메라·갤러리·메모·계산기·날씨 위젯이 한 화면에 모여 있어요.","category":"infra","state":"live","live":true,"pwa":true,"url":"https://jini5098.github.io/nexus-os/","github":"https://github.com/jini5098/nexus-os","lang":"HTML","langs":{"HTML":82504},"size":82504,"sizeText":"80.6 KB","created":"2026-07-06T18:48:27+09:00","createdDate":"2026-07-06","createdTime":"18:48","createdWeekday":"월요일","pushed":"2026-12-24T01:14:07+09:00","pushedDate":"2026-12-24","pushedTime":"01:14","commits":13,"firstCommit":"2026-07-06T18:51:06+09:00","lastCommit":"2026-12-24T01:14:06+09:00","firstCommitDate":"2026-07-06","lastCommitDate":"2026-12-24","signature":false,"sigLine":null},{"key":"TED-BigData","name":"TED-BigData","owner":"jini5098","full":"jini5098/TED-BigData","title":"TED-BigData 파이프라인","desc":"30분마다 돌던 데이터 수집 파이프라인 실험","story":"30분마다 GitHub Actions가 깨어나 엔트리 인기 작품을 모아 Supabase에 쌓아 두던 데이터 수집 파이프라인 실험. Selenium과 BeautifulSoup으로 만들었어요.","category":"ai","state":"tool","live":false,"pwa":false,"url":null,"github":"https://github.com/jini5098/TED-BigData","lang":"Python","langs":{"Python":7504},"size":7504,"sizeText":"7.3 KB","created":"2026-06-21T10:22:21+09:00","createdDate":"2026-06-21","createdTime":"10:22","createdWeekday":"일요일","pushed":"2026-06-21T10:39:50+09:00","pushedDate":"2026-06-21","pushedTime":"10:39","commits":4,"firstCommit":"2026-06-21T10:23:00+09:00","lastCommit":"2026-06-21T10:39:49+09:00","firstCommitDate":"2026-06-21","lastCommitDate":"2026-06-21","signature":false,"sigLine":null},{"key":"class.github.io","name":"class.github.io","owner":"jini5098","full":"jini5098/class.github.io","title":"우리반 광장 — 종료 안내","desc":"방 코드로 모이던 학급 커뮤니티, 지금은 종료 안내","story":"방 코드로 모여 퀴즈 배틀·그림 맞히기·수다방을 즐기던 학급 공간. 12월 9일 서비스를 마치고 지금은 종료 안내만 남아 있어요.","category":"school","state":"closed","live":true,"pwa":false,"url":"https://jini5098.github.io/class.github.io/","github":"https://github.com/jini5098/class.github.io","lang":"HTML","langs":{"HTML":1952,"JavaScript":286},"size":2238,"sizeText":"2.2 KB","created":"2026-06-06T07:53:39+09:00","createdDate":"2026-06-06","createdTime":"07:53","createdWeekday":"토요일","pushed":"2026-12-09T20:28:38+09:00","pushedDate":"2026-12-09","pushedTime":"20:28","commits":15,"firstCommit":"2026-06-06T07:55:39+09:00","lastCommit":"2026-12-09T20:28:35+09:00","firstCommitDate":"2026-06-06","lastCommitDate":"2026-12-09","signature":false,"sigLine":null},{"key":"shooter","name":"shooter","owner":"jini5098","full":"jini5098/shooter","title":"초능력 서바이벌: 에볼루션","desc":"네온 서바이벌 슈터","story":"일곱 가지 능력 중 하나를 골라 몰려오는 적을 버티는 네온 서바이벌 슈터. 레벨업마다 능력을 골라 키워요.","category":"game","state":"live","live":true,"pwa":false,"url":"https://jini5098.github.io/shooter/","github":"https://github.com/jini5098/shooter","lang":"HTML","langs":{"HTML":77311},"size":77311,"sizeText":"75.5 KB","created":"2026-05-31T20:50:03+09:00","createdDate":"2026-05-31","createdTime":"20:50","createdWeekday":"일요일","pushed":"2026-12-10T14:41:04+09:00","pushedDate":"2026-12-10","pushedTime":"14:41","commits":5,"firstCommit":"2026-05-31T20:50:18+09:00","lastCommit":"2026-12-10T13:59:26+09:00","firstCommitDate":"2026-05-31","lastCommitDate":"2026-12-10","signature":false,"sigLine":null},{"key":"jini5098.github.io","name":"jini5098.github.io","owner":"jini5098","full":"jini5098/jini5098.github.io","title":"윤진의 작업실 — 포트폴리오 허브","desc":"직접 만든 웹 앱·게임을 모은 작업실","story":"직접 만든 웹 앱과 게임을 한곳에 모은 포트폴리오 허브. 갈래별 필터와 \"오늘 뭐 하지?\" 추천까지 들어 있어요.","category":"infra","state":"live","live":true,"pwa":true,"url":"https://jini5098.github.io/","github":"https://github.com/jini5098/jini5098.github.io","lang":"HTML","langs":{"HTML":61698},"size":61698,"sizeText":"60.3 KB","created":"2026-05-29T14:41:29+09:00","createdDate":"2026-05-29","createdTime":"14:41","createdWeekday":"금요일","pushed":"2026-12-24T01:14:03+09:00","pushedDate":"2026-12-24","pushedTime":"01:14","commits":12,"firstCommit":"2026-05-29T14:42:30+09:00","lastCommit":"2026-12-24T01:14:01+09:00","firstCommitDate":"2026-05-29","lastCommitDate":"2026-12-24","signature":false,"sigLine":null},{"key":"Canvas","name":"Canvas","owner":"jini5098","full":"jini5098/Canvas","title":"Live Workspace","desc":"실시간 협업 드로잉 워크스페이스","story":"여럿이 동시에 그리는 실시간 협업 드로잉 워크스페이스. 로그인하거나 게스트로 바로 시작해요.","category":"creative","state":"live","live":true,"pwa":true,"url":"https://jini5098.github.io/Canvas/","github":"https://github.com/jini5098/Canvas","lang":"HTML","langs":{"HTML":145818,"PLpgSQL":41634,"JavaScript":14441},"size":201893,"sizeText":"197 KB","created":"2026-05-19T17:00:52+09:00","createdDate":"2026-05-19","createdTime":"17:00","createdWeekday":"화요일","pushed":"2026-12-09T07:43:57+09:00","pushedDate":"2026-12-09","pushedTime":"07:43","commits":33,"firstCommit":"2026-05-19T17:01:37+09:00","lastCommit":"2026-12-09T07:43:56+09:00","firstCommitDate":"2026-05-19","lastCommitDate":"2026-12-09","signature":false,"sigLine":null},{"key":"LOG","name":"LOG","owner":"jini5098","full":"jini5098/LOG","title":"LOG — 여행 영어","desc":"상황별 여행 영어 학습 프로그램","story":"공항·호텔·식당·쇼핑·관광, 상황별 여행 영어를 문법 교정과 함께 연습하는 학습 프로그램. 2026년 5월 16일, 올해 첫 저장소가 태어난 곳이에요.","category":"school","state":"live","live":true,"pwa":false,"url":"https://jini5098.github.io/LOG/","github":"https://github.com/jini5098/LOG","lang":"HTML","langs":{"HTML":30092},"size":30092,"sizeText":"29.4 KB","created":"2026-05-16T10:18:09+09:00","createdDate":"2026-05-16","createdTime":"10:18","createdWeekday":"토요일","pushed":"2026-12-14T14:36:13+09:00","pushedDate":"2026-12-14","pushedTime":"14:36","commits":5,"firstCommit":"2026-05-16T10:31:58+09:00","lastCommit":"2026-12-14T13:03:05+09:00","firstCommitDate":"2026-05-16","lastCommitDate":"2026-12-14","signature":false,"sigLine":null}],"categoriesMeta":[{"key":"game","name":"게임·아케이드","color":"#3FF5C6"},{"key":"ai","name":"AI·실험","color":"#A78BFA"},{"key":"creative","name":"타이포·창작","color":"#FF6B81"},{"key":"life","name":"일상·유틸","color":"#FFC44D"},{"key":"school","name":"학교·커뮤니티","color":"#5FD0F5"},{"key":"infra","name":"인프라·도구","color":"#8B9CFF"}]};
+/* ============================================================
+   LOG 2026 — app.js
+   DATA is injected just above by build.py (from repo-stats.json)
+   ============================================================ */
+(function () {
+  'use strict';
+
+  const $ = (s, el = document) => el.querySelector(s);
+  const $$ = (s, el = document) => Array.from(el.querySelectorAll(s));
+  const esc = (s = '') => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const nfmt = n => Number(n).toLocaleString('en-US');
+  const pad2 = n => String(n).padStart(2, '0');
+  const REDUCED = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  const CAT = Object.fromEntries(DATA.categories.map(c => [c.key, c]));
+  const REPO = Object.fromEntries(DATA.repos.map(r => [r.key, r]));
+  const DAYS = DATA.days;
+  const DAY_BY_DATE = Object.fromEntries(DAYS.map(d => [d.date, d]));
+  const DAY_INDEX = Object.fromEntries(DAYS.map((d, i) => [d.date, i]));
+  const TOT = DATA.totals;
+  const BUSY = DATA.busiest;
+
+  const MONO = {
+    'LOG': 'LO', 'Canvas': 'CV', 'jini5098.github.io': '작', 'shooter': 'SU', 'class.github.io': '반',
+    'TED-BigData': 'TB', 'nexus-os': 'NX', 'Entry-Layer-Folders': 'EF', 'typo': 'TY', '-': 'PZ',
+    'jump': 'JP', 'gaman': 'GA', 'chaebi': 'CB', 'pasta': 'PA', 'bot': 'BT', 'song': 'SG', 'toy': 'TO',
+    '365': '365', 'chat': '톡', 'file': 'DG', 'with': '나', 'play': 'P11', 'riplune.github.io': 'RP',
+    'sampler': '9P', 'jini5098': '윤', 'spell-forge': 'SF', 'food': '쾌', 'shape-master': '원',
+    'flux-arcade': 'FX', 'vitreo-island': 'VI', 'money': 'GF', 'shadow': '그', 'vector': 'VC'
+  };
+  const monoOf = r => MONO[r.key] || r.title.slice(0, 2);
+  const mmdd = date => { const p = date.split('-'); return (+p[1]) + '.' + (+p[2]); };
+  const ymdDot = date => date.replace(/-/g, '.');
+  const dateDot = date => { const p = date.split('-'); return (+p[1]) + '월 ' + (+p[2]) + '일'; };
+
+  const state = {
+    dayIndex: DAYS.length - 1,
+    month: null,
+    slide: 0,
+    scope: 'all',
+    cat: 'all',
+    q: '',
+    sort: 'new'
+  };
+  const initialIdx = DAY_INDEX[BUSY.day] != null ? DAY_INDEX[BUSY.day] : DAYS.length - 1;
+  state.dayIndex = initialIdx;
+  state.month = DAYS[initialIdx].month;
+
+  /* ============================================================
+     small UI helpers
+     ============================================================ */
+  let toastTimer = null;
+  function toast(msg) {
+    const el = $('#toast');
+    el.textContent = msg;
+    el.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => el.classList.remove('show'), 2600);
+  }
+
+  function stateBadge(r) {
+    if (r.state === 'live') return '<span class="badge-state live">라이브</span>';
+    if (r.state === 'closed') return '<span class="badge-state closed">종료</span>';
+    return '<span class="badge-state tool">도구</span>';
+  }
+
+  function tile(r, size) {
+    const m = monoOf(r);
+    return `<div class="mono-tile${size ? ' ' + size : ''}${m.length > 2 ? ' long' : ''}" style="--c:${CAT[r.category].color}" aria-hidden="true">${esc(m)}</div>`;
+  }
+  function tileText(r) {
+    return `<span class="mono-tile sm${monoOf(r).length > 2 ? ' long' : ''}" style="--c:${CAT[r.category].color}" aria-hidden="true">${esc(monoOf(r))}</span>`;
+  }
+
+  /* ============================================================
+     SOUND (Web Audio — OFF by default)
+     ============================================================ */
+  const Sound = (() => {
+    let ctx = null, master = null, on = false;
+    function ensure() {
+      if (!ctx) {
+        const AC = window.AudioContext || window.webkitAudioContext;
+        if (!AC) return false;
+        ctx = new AC();
+        master = ctx.createGain();
+        master.gain.value = 0.055;
+        master.connect(ctx.destination);
+      }
+      if (ctx.state === 'suspended') ctx.resume().catch(() => {});
+      return true;
+    }
+    function blip(freq = 660, dur = 0.06, type = 'sine', vol = 1) {
+      if (!on || !ensure()) return;
+      try {
+        const o = ctx.createOscillator(), g = ctx.createGain();
+        o.type = type; o.frequency.value = freq;
+        const t = ctx.currentTime;
+        g.gain.setValueAtTime(0.0001, t);
+        g.gain.exponentialRampToValueAtTime(vol, t + 0.012);
+        g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+        o.connect(g); g.connect(master);
+        o.start(t); o.stop(t + dur + 0.04);
+      } catch (e) { /* ignore */ }
+    }
+    function chord(fs = [523.25, 659.25, 783.99]) {
+      if (!on || !ensure()) return;
+      fs.forEach((f, i) => setTimeout(() => blip(f, 0.18, 'triangle', 0.65), i * 55));
+    }
+    return {
+      toggle() { on = !on; if (on) { ensure(); blip(880, 0.08, 'sine', 0.8); } return on; },
+      get on() { return on; },
+      blip, chord
+    };
+  })();
+
+  function initSound() {
+    const btn = $('#soundBtn'), label = $('#soundLabel');
+    btn.addEventListener('click', () => {
+      const on = Sound.toggle();
+      btn.setAttribute('aria-pressed', String(on));
+      btn.setAttribute('aria-label', on ? '사운드 끄기' : '사운드 켜기');
+      btn.title = on ? '사운드 끄기' : '사운드 켜기 (기본 꺼짐)';
+      label.textContent = on ? '소리 켜짐' : '소리';
+    });
+    document.addEventListener('click', e => {
+      if (!Sound.on) return;
+      const t = e.target && e.target.closest ? e.target.closest('button, a, .cal-cell.has, .pill, .rhythm-bar') : null;
+      if (t && !t.closest('#soundBtn')) Sound.blip(700, 0.045, 'sine', 0.55);
+    });
+  }
+
+  /* ============================================================
+     STARFIELD
+     ============================================================ */
+  function initStars() {
+    const cvs = $('#stars');
+    if (!cvs) return;
+    const ctx = cvs.getContext('2d');
+    let w = 0, h = 0, stars = [], raf = null, t = 0;
+    function resize() {
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      w = window.innerWidth; h = window.innerHeight;
+      cvs.width = Math.round(w * dpr); cvs.height = Math.round(h * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      const count = Math.min(170, Math.max(46, Math.round(w * h / 9000)));
+      stars = Array.from({ length: count }, () => ({
+        x: Math.random() * w, y: Math.random() * h,
+        r: Math.random() * 1.25 + 0.3,
+        p: Math.random() * Math.PI * 2,
+        s: Math.random() * 0.9 + 0.25,
+        c: Math.random() < 0.12 ? '#3FF5C6' : (Math.random() < 0.16 ? '#A78BFA' : '#ffffff')
+      }));
+    }
+    function draw() {
+      ctx.clearRect(0, 0, w, h);
+      for (const s of stars) {
+        const a = 0.18 + 0.55 * (0.5 + 0.5 * Math.sin(t * s.s + s.p));
+        ctx.globalAlpha = a;
+        ctx.fillStyle = s.c;
+        ctx.beginPath(); ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2); ctx.fill();
+      }
+      ctx.globalAlpha = 1;
+    }
+    function loop() { t += 0.016; draw(); raf = requestAnimationFrame(loop); }
+    resize();
+    window.addEventListener('resize', () => { resize(); if (REDUCED) draw(); });
+    if (REDUCED) { draw(); return; }
+    loop();
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) { if (raf) cancelAnimationFrame(raf); raf = null; }
+      else if (!raf) loop();
+    });
+  }
+
+  /* ============================================================
+     HERO
+     ============================================================ */
+  function countUp(el, target) {
+    if (REDUCED) { el.textContent = nfmt(target); return; }
+    const dur = 1500, t0 = performance.now();
+    function step(t) {
+      const p = Math.min(1, (t - t0) / dur);
+      const e = 1 - Math.pow(1 - p, 4);
+      el.textContent = nfmt(Math.round(target * e));
+      if (p < 1) requestAnimationFrame(step); else el.textContent = nfmt(target);
+    }
+    requestAnimationFrame(step);
+  }
+
+  function renderHero() {
+    const kpis = [
+      { k: '공개 저장소', v: TOT.repos, unit: '개', sub: `jini5098 ${TOT.jiniRepos} + riplune ${TOT.orgRepos}`, c: 'var(--mint)' },
+      { k: '라이브 사이트', v: TOT.live, unit: '곳', sub: `jini5098 ${TOT.live - TOT.orgRepos} + riplune 1`, c: 'var(--sky)' },
+      { k: '누적 커밋', v: TOT.commits, unit: '', sub: `${TOT.activeDays}일 활동 · 하루 최고 ${BUSY.dayCommits}`, c: 'var(--violet)' },
+      { k: '활동 개월', v: TOT.activeMonths, unit: '개월', sub: '5월 → 12월 · 12월에 75%', c: 'var(--amber)' }
+    ];
+    $('#kpis').innerHTML = kpis.map((x, i) => `
+      <div class="kpi" style="--k:${x.c}">
+        <div class="kpi-k">${x.k}</div>
+        <div class="kpi-v"><span data-count="${x.v}">0</span>${x.unit ? `<small>${x.unit}</small>` : ''}</div>
+        <div class="kpi-sub">${esc(x.sub)}</div>
+      </div>`).join('');
+    const spans = $$('#kpis [data-count]');
+    setTimeout(() => spans.forEach(sp => countUp(sp, +sp.dataset.count)), 180);
+
+    const maxC = Math.max(...DATA.months.map(m => m.commits));
+    $('#heroRhythm').innerHTML = DATA.months.map(m => {
+      const h = Math.max(7, Math.round(Math.sqrt(m.commits / maxC) * 100));
+      return `<button type="button" class="rhythm-bar${m.key === BUSY.month ? ' hot' : ''}" data-month="${m.month}" style="--h:${h}%" aria-label="${m.label} — 커밋 ${m.commits}, 저장소 ${m.reposCreated}개. 누르면 타임라인에서 열려요">
+        <span class="rb-track"><span class="rb-fill"></span></span>
+        <span class="rb-lab"><b>${m.label}</b>${m.commits}커밋</span>
+      </button>`;
+    }).join('');
+    $('#heroRhythm').addEventListener('click', e => {
+      const b = e.target.closest('.rhythm-bar');
+      if (!b) return;
+      selectMonth(+b.dataset.month);
+      scrollToSection('timeline');
+    });
+  }
+
+  function scrollToSection(id) {
+    const el = document.getElementById(id);
+    if (el) el.scrollIntoView({ behavior: REDUCED ? 'auto' : 'smooth', block: 'start' });
+  }
+
+  /* ============================================================
+     TIMELINE — month bar, chart, calendar, scrubber, spotlight
+     ============================================================ */
+  function renderMonthBar() {
+    $('#monthBar').innerHTML = DATA.months.map(m => `
+      <button type="button" class="m-pill${m.month === state.month ? ' on' : ''}${m.reposCreated === 0 ? ' quiet' : ''}" role="tab" aria-selected="${m.month === state.month}" data-month="${m.month}">
+        <b>${m.label}${m.reposCreated === 0 ? '<span class="quiet-tag">쉬어 감</span>' : ''}</b>
+        <span>저장소 ${m.reposCreated} · 커밋 ${m.commits}</span>
+      </button>`).join('');
+  }
+
+  function renderMonthChart() {
+    const maxC = Math.max(...DATA.months.map(m => m.commits));
+    $('#monthChart').innerHTML = DATA.months.map(m => {
+      const h = Math.max(6, Math.round(Math.sqrt(m.commits / maxC) * 100));
+      return `<button type="button" class="mcol${m.month === state.month ? ' on' : ''}" data-month="${m.month}" style="--h:${h}%" aria-label="${m.label} — 커밋 ${m.commits}, 저장소 ${m.reposCreated}개, 활동 ${m.activeDays}일">
+        <span class="bar-track"><span class="bar"></span></span>
+        <span class="val">${m.commits}</span>
+        <span class="lab">${m.month}월</span>
+      </button>`;
+    }).join('');
+  }
+
+  function renderMonthNote() {
+    const m = DATA.months.find(x => x.month === state.month);
+    let extra = '';
+    if (m.reposCreated > 0) {
+      const titles = m.repos.map(k => REPO[k].title).join(' · ');
+      extra = `<span class="mn-repos">이 달의 탄생 — ${esc(titles)}</span>`;
+    } else {
+      extra = `<span class="mn-repos">새 저장소 없이 기존 프로젝트를 다듬으며 숨을 고른 달 — 이 달의 커밋 ${m.commits}개</span>`;
+    }
+    $('#monthNote').innerHTML = `<span><b>${m.label}</b> · 활동 <b>${m.activeDays}일</b> · 저장소 <b>${m.reposCreated}개</b> · 커밋 <b>${m.commits}</b></span>${extra}`;
+  }
+
+  function renderCalendar() {
+    const m = state.month;
+    const month = DATA.months.find(x => x.month === m);
+    $('#calMonth').textContent = `2026.${pad2(m)}`;
+    $('#calSub').textContent = `${month.activeDays}일 활동 · ${month.reposCreated}개 탄생 · 커밋 ${month.commits}`;
+
+    const firstDow = new Date(2026, m - 1, 1).getDay(); // 0=일
+    const daysInMonth = new Date(2026, m, 0).getDate();
+    const monthDays = DAYS.filter(d => d.month === m);
+    const maxCommits = Math.max(1, ...monthDays.map(d => d.commits));
+
+    let html = '';
+    for (let i = 0; i < firstDow; i++) html += '<div class="cal-cell empty" aria-hidden="true"></div>';
+    for (let day = 1; day <= daysInMonth; day++) {
+      const ds = `2026-${pad2(m)}-${pad2(day)}`;
+      const d = DAY_BY_DATE[ds];
+      if (!d) {
+        let cls = 'cal-cell off';
+        if (ds > DATA.range.end) cls += ' future';
+        html += `<div class="${cls}" aria-hidden="true"><span class="cnum">${day}</span></div>`;
+        continue;
+      }
+      const ratio = d.commits / maxCommits;
+      const a = +(0.13 + 0.46 * Math.sqrt(ratio)).toFixed(2);
+      const w = Math.max(8, Math.round(Math.sqrt(ratio) * 100));
+      const cls = ['cal-cell', 'has'];
+      if (d.created.length) cls.push('mk');
+      if (d.index === state.dayIndex) cls.push('sel');
+      if (ds === DATA.range.end) cls.push('today');
+      const label = `${dateDot(ds)} ${d.weekday}, 커밋 ${d.commits}개${d.created.length ? ', 새 저장소 ' + d.created.map(k => REPO[k].title).join(', ') : ''}`;
+      html += `<button type="button" class="${cls.join(' ')}" data-index="${d.index}" style="--a:${a};--w:${w}%" aria-label="${esc(label)}" aria-pressed="${d.index === state.dayIndex}">
+        <span class="cnum">${day}</span>
+        <span class="cbar" aria-hidden="true"><i></i></span>
+        ${d.created.length ? '<span class="mk" aria-hidden="true">✦</span>' : ''}
+      </button>`;
+    }
+    $('#calGrid').innerHTML = html;
+  }
+
+  function renderScrub() {
+    const d = DAYS[state.dayIndex];
+    const range = $('#dayRange');
+    range.max = String(DAYS.length - 1);
+    range.value = String(state.dayIndex);
+    range.style.setProperty('--fill', (state.dayIndex / (DAYS.length - 1) * 100).toFixed(1) + '%');
+    range.setAttribute('aria-valuetext', `${dateDot(d.date)} ${d.weekday}, 커밋 ${d.commits}`);
+    $('#stepMeta').innerHTML = `<b>${ymdDot(d.date)}</b> ${d.weekday} · 커밋 <b>${d.commits}</b> · 새 저장소 <b>${d.created.length}</b>`;
+    $('#stepPos').textContent = `${state.dayIndex + 1} / ${DAYS.length}`;
+    const prev = DAYS[state.dayIndex - 1], next = DAYS[state.dayIndex + 1];
+    $('#prevDay').disabled = !prev;
+    $('#nextDay').disabled = !next;
+    $('#prevLabel').textContent = prev ? mmdd(prev.date) : '처음';
+    $('#nextLabel').textContent = next ? mmdd(next.date) : '끝';
+    $('#prevDay').setAttribute('aria-label', prev ? `이전 활동일 ${dateDot(prev.date)}` : '처음 활동일');
+    $('#nextDay').setAttribute('aria-label', next ? `다음 활동일 ${dateDot(next.date)}` : '마지막 활동일');
+  }
+
+  function cardHTML(r, kind, dayCommits) {
+    const c = CAT[r.category];
+    const m = monoOf(r);
+    const urlHost = r.url ? r.url.replace(/^https?:\/\//, '') : ('github.com/' + r.full);
+    let acts;
+    if (r.live) {
+      acts = `<a class="mini-btn go" href="${r.url}" target="_blank" rel="noopener">${r.state === 'closed' ? '종료 안내 열기 ↗' : '사이트 열기 ↗'}</a>
+        <a class="mini-btn" href="${r.github}" target="_blank" rel="noopener">GitHub</a>
+        <button type="button" class="mini-btn pv" data-preview="${esc(r.key)}">미리보기 창</button>`;
+    } else {
+      acts = `<a class="mini-btn go" href="${r.github}" target="_blank" rel="noopener">GitHub에서 보기 ↗</a>`;
+    }
+    const badge = kind === 'created'
+      ? `<span class="time-badge">${r.createdTime} KST 탄생</span>`
+      : `<span class="time-badge day">이날 ${dayCommits}커밋</span>`;
+    return `<article class="pcard" style="--c:${c.color}" data-key="${esc(r.key)}">
+      <div class="pcard-prev" aria-hidden="true">
+        <div class="pv-dots"><i></i><i></i><i></i></div>
+        <div class="pv-mono${m.length > 2 ? ' long' : ''}">${esc(m)}</div>
+        <div class="pv-url">${esc(urlHost)}</div>
+      </div>
+      <div class="pcard-badges"><span class="cat-badge" style="--c:${c.color}">${c.name}</span>${badge}${stateBadge(r)}</div>
+      <h3 class="pcard-title">${esc(r.title)}</h3>
+      <p class="pcard-desc">${esc(r.desc)}</p>
+      <p class="pcard-story">${esc(r.story)}</p>
+      <div class="pcard-meta">
+        <span>${esc(r.lang || '문서')}</span><span>${r.sizeText}</span><span>총 ${r.commits}커밋</span>${dayCommits ? `<span class="hot">이날 ${dayCommits}커밋</span>` : ''}<span>${ymdDot(r.createdDate)} ${r.createdTime}</span>
+      </div>
+      <div class="pcard-actions">${acts}</div>
+    </article>`;
+  }
+
+  function renderSpot() {
+    const d = DAYS[state.dayIndex];
+    const dayCount = Object.fromEntries(d.active.map(a => [a.key, a.commits]));
+    const created = d.created.map(k => REPO[k]);
+    const createdKeys = new Set(created.map(r => r.key));
+    const others = d.active.filter(a => !createdKeys.has(a.key)).map(a => ({ repo: REPO[a.key], commits: a.commits }));
+
+    const cards = [];
+    created.forEach(r => cards.push({ repo: r, kind: 'created', dayCommits: dayCount[r.key] || 0 }));
+    for (const o of others) {
+      if (cards.length >= 2) break;
+      cards.push({ repo: o.repo, kind: 'active', dayCommits: o.commits });
+    }
+
+    const label = created.length
+      ? `<span class="sp-dot" aria-hidden="true">✦</span> 이날 태어난 세계`
+      : `이날 손본 프로젝트`;
+    const first = otherLabelText(d, created, others);
+
+    const chips = d.active.map(a => {
+      const r = REPO[a.key];
+      return `<span class="chip" style="--c:${CAT[r.category].color}"><i aria-hidden="true"></i>${esc(r.title)}<b>${a.commits}</b></span>`;
+    }).join('');
+
+    $('#spot').innerHTML = `
+      <div class="spot-date">
+        <div class="spot-date-main"><span class="spot-year">2026</span><span class="spot-md">${pad2(d.month)}.${pad2(d.day)}</span></div>
+        <div class="spot-info">
+          <span class="stat-chip wd">${d.weekday}</span>
+          <span class="stat-chip">커밋 <b>${d.commits}</b></span>
+          <span class="stat-chip new">새 저장소 <b>${d.created.length}</b></span>
+          <span class="stat-chip">손본 프로젝트 <b>${d.active.length}</b></span>
+        </div>
+      </div>
+      <div class="spot-label">${label}</div>
+      <div class="spot-cards">${cards.map(x => cardHTML(x.repo, x.kind, x.dayCommits)).join('')}</div>
+      <div>
+        <div class="chips-label">이날 커밋한 프로젝트 (${d.active.length})</div>
+        <div class="chips">${chips}</div>
+      </div>`;
+    void first;
+  }
+
+  function otherLabelText() { return ''; }
+
+  function selectDate(index, opts = {}) {
+    index = Math.max(0, Math.min(DAYS.length - 1, index));
+    const prevIndex = state.dayIndex;
+    if (index === prevIndex && !opts.force) return;
+    state.dayIndex = index;
+    const m = DAYS[index].month;
+    const monthChanged = m !== state.month;
+    state.month = m;
+    if (monthChanged) renderMonthBar();
+    renderMonthChart();
+    renderMonthNote();
+    renderCalendar();
+    renderScrub();
+    renderSpot();
+    if (Sound.on && prevIndex !== index) Sound.blip(600, 0.045, 'sine', 0.5);
+  }
+
+  function selectMonth(month) {
+    const m = DATA.months.find(x => x.month === month);
+    if (!m || m.firstIndex == null) return;
+    if (state.month === month) {
+      if (DAYS[state.dayIndex].month !== month) selectDate(m.firstIndex);
+      return;
+    }
+    selectDate(m.firstIndex);
+    if (Sound.on) Sound.blip(760, 0.07, 'triangle', 0.55);
+  }
+
+  function initTimeline() {
+    $('#monthBar').addEventListener('click', e => {
+      const b = e.target.closest('.m-pill');
+      if (b) selectMonth(+b.dataset.month);
+    });
+    $('#monthChart').addEventListener('click', e => {
+      const b = e.target.closest('.mcol');
+      if (b) selectMonth(+b.dataset.month);
+    });
+    $('#calGrid').addEventListener('click', e => {
+      const b = e.target.closest('.cal-cell.has');
+      if (b) selectDate(+b.dataset.index);
+    });
+    $('#prevDay').addEventListener('click', () => selectDate(state.dayIndex - 1));
+    $('#nextDay').addEventListener('click', () => selectDate(state.dayIndex + 1));
+    $('#dayRange').addEventListener('input', e => {
+      selectDate(+e.target.value);
+    });
+    $('#spot').addEventListener('click', e => {
+      const b = e.target.closest('[data-preview]');
+      if (b) openPreview(b.dataset.preview);
+    });
+  }
+
+  /* ============================================================
+     PREVIEW MODAL
+     ============================================================ */
+  let pvLastFocus = null;
+  function openPreview(key) {
+    const r = REPO[key];
+    if (!r || !r.url) return;
+    const modal = $('#previewModal');
+    pvLastFocus = document.activeElement;
+    $('#pvTitle').textContent = r.title;
+    $('#pvCat').textContent = CAT[r.category].name + ' · 미리보기';
+    $('#pvUrl').textContent = r.url;
+    const t = $('#pvTile');
+    t.textContent = monoOf(r);
+    t.classList.toggle('long', monoOf(r).length > 2);
+    t.style.setProperty('--c', CAT[r.category].color);
+    $('#pvOpen').href = r.url;
+    $('#pvGithub').href = r.github;
+    $('#pvFrame').src = r.url;
+    modal.classList.add('open');
+    modal.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+    const closeBtn = modal.querySelector('.icon-btn');
+    if (closeBtn) closeBtn.focus();
+  }
+  function closePreview() {
+    const modal = $('#previewModal');
+    if (!modal.classList.contains('open')) return;
+    modal.classList.remove('open');
+    modal.setAttribute('aria-hidden', 'true');
+    $('#pvFrame').src = 'about:blank';
+    document.body.style.overflow = '';
+    if (pvLastFocus && pvLastFocus.focus) pvLastFocus.focus();
+    pvLastFocus = null;
+  }
+  function initPreview() {
+    const modal = $('#previewModal');
+    modal.addEventListener('click', e => {
+      if (e.target.closest('[data-close]')) closePreview();
+    });
+  }
+
+  /* ============================================================
+     WRAPPED STORY DECK
+     ============================================================ */
+  const barH = (v, max) => Math.max(5, Math.round(Math.sqrt(v / max) * 100));
+
+  function slideHTML() {
+    const slides = [];
+    const MAXC = Math.max(...DATA.months.map(m => m.commits));
+
+    /* 1 — 가장 뜨거웠던 순간 */
+    slides.push({
+      title: '가장 뜨거웠던 순간',
+      html: `
+        <div class="s-head"><span class="s-no">01</span><h3>가장 뜨거웠던 순간</h3></div>
+        <div class="peak-grid">
+          <div class="peak-card"><div class="peak-k">가장 뜨거운 달</div><div class="peak-v">${BUSY.monthLabel}</div><div class="peak-sub">${nfmt(BUSY.monthCommits)} 커밋 · 전체의 ${BUSY.monthShare}%</div></div>
+          <div class="peak-card"><div class="peak-k">가장 바쁜 하루</div><div class="peak-v">${mmdd(BUSY.day)}</div><div class="peak-sub">${BUSY.dayCommits} 커밋 · 새 저장소 ${BUSY.dayCreated.length}개</div></div>
+        </div>
+        <div class="mchart" role="img" aria-label="월별 커밋 막대 그래프 — 12월 468커밋으로 가장 높아요">
+          ${DATA.months.map(m => `<div class="mc${m.key === BUSY.month ? ' hot' : ''}"><div class="mc-track"><span class="mc-bar" style="--h:${barH(m.commits, MAXC)}%"></span></div><span class="mc-v">${nfmt(m.commits)}</span><span class="mc-l">${m.month}월</span></div>`).join('')}
+        </div>
+        <p class="s-note">12월 한 달에만 <b>468커밋</b> — 올해 전체의 <b>${BUSY.monthShare}%</b>가 이 한 달에 쏟아졌어요. 12월 20일 하루에만 저장소 두 개(<b>GOLDEN FELT</b>, <b>Vitreo Island</b>)가 문을 열고 <b>58커밋</b>. 12월 8일부터는 <b>${TOT.streak}일 연속</b> 커밋 불꽃이 이어졌고요. 가장 조용한 달은 8월 — 저장소 1개, 커밋 3개였어요.</p>`
+    });
+
+    /* 2 — 만든 것의 지도 */
+    const maxCat = Math.max(...DATA.categories.map(c => c.count));
+    slides.push({
+      title: '만든 것의 지도',
+      html: `
+        <div class="s-head"><span class="s-no">02</span><h3>만든 것의 지도</h3></div>
+        <div class="cat-list">
+          ${DATA.categories.map(c => `<div class="cat-row" style="--c:${c.color}"><div class="cr-name"><i aria-hidden="true"></i>${c.name}</div><div class="cr-bar"><i style="--w:${Math.round(c.count / maxCat * 100)}%"></i></div><div class="cr-val"><b>${c.count}</b>개 · ${c.pct}%</div></div>`).join('')}
+        </div>
+        <p class="s-note">게임·아케이드와 일상·유틸이 나란히 <b>8개</b>씩. 33개 저장소가 <b>6개 갈래</b>에 고르게 퍼져 있어요 — 한 우물만 파지 않은, 올해의 '장르 파괴자'.</p>`
+    });
+
+    /* 3 — 언어와 크기 */
+    const langs = DATA.languages.rows.filter(l => l.repos > 0);
+    const MAXB = Math.max(...langs.map(l => l.bytesPct));
+    slides.push({
+      title: '언어와 크기',
+      html: `
+        <div class="s-head"><span class="s-no">03</span><h3>언어와 크기</h3></div>
+        <div class="lang-grid">
+          <div>
+            <div class="panel-sub">주 언어 분포 — 저장소 수 / 코드 바이트 비중</div>
+            ${langs.map(l => `<div class="lang-row"><span class="lr-name">${esc(l.name)}</span><span class="lr-bar"><i style="--w:${Math.round(l.bytesPct / MAXB * 100)}%"></i></span><span class="lr-val"><b>${l.repos}</b>개 · ${l.bytesText}</span></div>`).join('')}
+            <div class="panel-sub" style="margin-top:18px">가장 무거운 빌드 TOP 5</div>
+            ${DATA.biggest.map(b => `<div class="size-item"><span class="si-name" style="--c:${CAT[REPO[b.key].category].color}"><i aria-hidden="true"></i><span>${esc(b.title)}</span></span><span class="si-num"><b>${b.sizeText}</b> · 커밋 ${b.commits}</span></div>`).join('')}
+          </div>
+          <div>
+            <div class="panel-sub">작지만 알찬 보석 TOP 3</div>
+            ${DATA.gems.map(b => `<div class="size-item"><span class="si-name" style="--c:${CAT[REPO[b.key].category].color}"><i aria-hidden="true"></i><span>${esc(b.title)}</span></span><span class="si-num"><b>${b.sizeText}</b> · 커밋 ${b.commits}</span></div>`).join('')}
+            <p class="s-note" style="margin-top:16px">HTML 하나로 24개 저장소가 돌아가요. 전체 코드는 <b>${TOT.bytesText}</b>. 가장 큰 것은 하루 만에 올린 <b>그림자 조각</b>(2.01MB, 커밋 1개)이고, 가장 작은 보석은 13.6KB짜리 <b>「선물이 도착했어요」</b>, 13.7KB짜리 <b>「톡반장」</b>이에요.</p>
+          </div>
+        </div>`
+    });
+
+    /* 4 — 시그니처 6선 */
+    slides.push({
+      title: '시그니처 6선',
+      html: `
+        <div class="s-head"><span class="s-no">04</span><h3>시그니처 6선</h3></div>
+        <div class="sig-grid">
+          ${DATA.signature.map((k, i) => {
+            const r = REPO[k], c = CAT[r.category], m = monoOf(r);
+            return `<a class="sig-card" style="--c:${c.color}" href="${r.url}" target="_blank" rel="noopener" aria-label="${esc(r.title)} 열기">
+              <div class="sig-top">${tileText(r)}<span class="sig-no">${pad2(i + 1)}</span></div>
+              <h4>${esc(r.title)}</h4>
+              <p>${esc(r.sigLine)}</p>
+              <div class="sig-meta">${c.name} · 커밋 ${r.commits} · ${r.sizeText} · <b style="color:var(--ink)">열기 ↗</b></div>
+            </a>`;
+          }).join('')}
+        </div>
+        <p class="s-note">게임·편지·AI·공동체·제작 도구까지 — 하나씩 골라도 서로 다른 여섯 개의 세계. 카드를 누르면 바로 열려요.</p>`
+    });
+
+    /* 5 — 2026 빌더 타이틀 */
+    const badges = [
+      { t: '하루 다작 메이커', d: '12월 20일 하루에 저장소 두 개(GOLDEN FELT · Vitreo Island)를 세우고 58커밋.', c: 'var(--mint)' },
+      { t: '장르 파괴자', d: '게임·아케이드부터 AI·실험, 타이포·창작, 인프라까지 6개 갈래를 모두.', c: 'var(--violet)' },
+      { t: 'PWA 수집가', d: `라이브 사이트 ${TOT.live}곳 중 ${TOT.pwa}곳에 웹 앱 매니페스트를 달았어요.`, c: 'var(--sky)' },
+      { t: '19일 연속 불꽃', d: '12월 8일부터 12월 26일까지 하루도 빠짐없이 커밋.', c: 'var(--amber)' },
+      { t: '한 방의 미학', d: '그림자 조각 — 단일 HTML 2.01MB, 커밋은 단 1개.', c: 'var(--coral)' },
+      { t: '첫 테이프 끊기', d: '5월 16일의 첫 저장소 LOG가 올해의 시작을 열었어요.', c: 'var(--steel)' }
+    ];
+    slides.push({
+      title: '2026 빌더 타이틀',
+      html: `
+        <div class="s-head"><span class="s-no">05</span><h3>2026 빌더 타이틀</h3></div>
+        <div class="title-hero">
+          <span class="th-k">올해의 타이틀</span>
+          <span class="th-v">연말 폭주 기관차</span>
+          <span class="th-sub">12월 한 달에만 468커밋(전체의 ${BUSY.monthShare}%) — 11월과 12월, 두 달 동안 저장소 22개가 문을 열었어요. 올해 커밋의 84%가 마지막 두 달에 쏟아졌습니다.</span>
+        </div>
+        <div class="badges">
+          ${badges.map(b => `<div class="badge" style="--c:${b.c}"><div class="bd-top"><span class="bd-dot" aria-hidden="true"></span><b>${b.t}</b></div><span>${b.d}</span></div>`).join('')}
+        </div>`
+    });
+
+    /* 6 — 마지막 주의 스퍼트 */
+    const RECENT_NOTES = {
+      '2026-12-19': { t: 'FLUX ARCADE 탄생', s: '시간 분신 협동 액션에서 12종 네온 아케이드로 · 이날 13커밋', k: 'flux-arcade' },
+      '2026-12-20': { t: 'GOLDEN FELT · Vitreo Island 탄생', s: '하루 최고 58커밋 · 새 저장소 2개', k: 'money' },
+      '2026-12-21': { t: '허브 v2와 GOLDEN FELT 다듬기', s: '39커밋 · 포트폴리오 허브와 프로필 README 갱신', k: 'jini5098.github.io' },
+      '2026-12-22': { t: '스펠 포지 v64', s: '뱀서라이트 최종 다듬기 · 18커밋', k: 'spell-forge' },
+      '2026-12-23': { t: '플레이존 종료 안내', s: '서비스 정리와 메타 보강 · 18커밋', k: '-' },
+      '2026-12-24': { t: 'PWA·SEO 마무리', s: '허브·365·여러 사이트 점검 · 27커밋', k: '365' },
+      '2026-12-25': { t: '그림자 조각 · Vector 탄생', s: '크리스마스에 두 개의 새 세계 · 23커밋', k: 'shadow' },
+      '2026-12-26': { t: 'Vector 「API입니다」 모드', s: '새벽 Vector 업데이트 · 이날 11커밋', k: 'vector' }
+    };
+    slides.push({
+      title: '마지막 주의 스퍼트',
+      html: `
+        <div class="s-head"><span class="s-no">06</span><h3>마지막 주의 스퍼트</h3></div>
+        <p class="s-note" style="margin-top:-6px"><b>12.19 → 12.26</b>, 8일 동안 <b>${DATA.recent.commits}커밋</b> · 새 저장소 <b>${DATA.recent.created.length}개</b>.</p>
+        <div class="recent-list">
+          ${DATA.recent.row.slice().reverse().map(d => {
+            const note = RECENT_NOTES[d.date] || { t: '업데이트', s: '', k: null };
+            return `<div class="recent-row">
+              <span class="rr-date"><b>${mmdd(d.date)}</b> ${d.weekday}</span>
+              <span class="rr-main"><span class="rr-title">${esc(note.t)}</span><span class="rr-sub">${esc(note.s)}</span></span>
+              <span class="rr-right"><span class="rr-commits">${d.commits}커밋</span><button type="button" class="mini-btn rr-jump" data-jump-date="${d.date}">날짜별 보기</button></span>
+            </div>`;
+          }).join('')}
+        </div>`
+    });
+
+    return slides;
+  }
+
+  let SLIDES = [];
+
+  function renderStories() {
+    SLIDES = slideHTML();
+    $('#wStage').innerHTML = SLIDES.map((s, i) => `<article class="slide${i === 0 ? ' on' : ''}" data-slide="${i}" role="group" aria-roledescription="카드" aria-label="${i + 1} / ${SLIDES.length} — ${esc(s.title)}">${s.html}</article>`).join('');
+    $('#wDots').innerHTML = SLIDES.map((s, i) => `<button type="button" class="w-dot${i === 0 ? ' on' : ''}" data-dot="${i}" role="tab" aria-selected="${i === 0}" aria-label="${i + 1}번째 카드 — ${esc(s.title)}"></button>`).join('');
+    updateStoryChrome();
+  }
+
+  function updateStoryChrome() {
+    const n = SLIDES.length;
+    $$('#wStage .slide').forEach((el, i) => el.classList.toggle('on', i === state.slide));
+    $$('#wDots .w-dot').forEach((el, i) => {
+      el.classList.toggle('on', i === state.slide);
+      el.setAttribute('aria-selected', String(i === state.slide));
+    });
+    $('#wBar').style.width = ((state.slide + 1) / n * 100).toFixed(2) + '%';
+    $('#wCount').textContent = `${pad2(state.slide + 1)} / ${pad2(n)}`;
+  }
+
+  function goSlide(i, opts = {}) {
+    const n = SLIDES.length;
+    const next = ((i % n) + n) % n;
+    if (next === state.slide) return;
+    state.slide = next;
+    updateStoryChrome();
+    if (Sound.on && !opts.silent) Sound.chord([523.25, 659.25, 783.99].map(f => f * (1 + state.slide * 0.02)));
+  }
+
+  function initStories() {
+    $('#wPrev').addEventListener('click', () => goSlide(state.slide - 1));
+    $('#wNext').addEventListener('click', () => goSlide(state.slide + 1));
+    $('#wDots').addEventListener('click', e => {
+      const d = e.target.closest('[data-dot]');
+      if (d) goSlide(+d.dataset.dot);
+    });
+    $('#wStage').addEventListener('click', e => {
+      const b = e.target.closest('[data-jump-date]');
+      if (b) {
+        const idx = DAY_INDEX[b.dataset.jumpDate];
+        if (idx != null) { selectDate(idx); scrollToSection('timeline'); }
+      }
+    });
+    // swipe
+    let sx = 0, sy = 0, tracking = false;
+    const stage = $('#wStage');
+    stage.addEventListener('touchstart', e => {
+      if (e.touches.length !== 1) return;
+      sx = e.touches[0].clientX; sy = e.touches[0].clientY; tracking = true;
+    }, { passive: true });
+    stage.addEventListener('touchend', e => {
+      if (!tracking) return;
+      tracking = false;
+      const t = e.changedTouches[0];
+      const dx = t.clientX - sx, dy = t.clientY - sy;
+      if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy) * 1.4) goSlide(state.slide + (dx < 0 ? 1 : -1));
+    }, { passive: true });
+  }
+
+  /* ============================================================
+     ARCHIVE
+     ============================================================ */
+  const SORT_LABEL = { new: '최신순', old: '오래된순', commits: '커밋순', size: '용량순' };
+
+  function initArchiveControls() {
+    $('#catPills').innerHTML = `<button type="button" class="pill on" data-cat="all">전체 <small>${TOT.repos}</small></button>` +
+      DATA.categories.map(c => `<button type="button" class="pill" data-cat="${c.key}" style="--c:${c.color}"><i aria-hidden="true"></i>${c.name} <small>${c.count}</small></button>`).join('');
+    $('#scopeSeg').addEventListener('click', e => {
+      const b = e.target.closest('button[data-scope]');
+      if (!b) return;
+      state.scope = b.dataset.scope;
+      $$('#scopeSeg button').forEach(x => { const on = x === b; x.classList.toggle('on', on); x.setAttribute('aria-selected', String(on)); });
+      renderGallery();
+    });
+    $('#catPills').addEventListener('click', e => {
+      const b = e.target.closest('.pill');
+      if (!b) return;
+      state.cat = b.dataset.cat;
+      $$('#catPills .pill').forEach(x => x.classList.toggle('on', x === b));
+      renderGallery();
+    });
+    $('#searchInput').addEventListener('input', e => { state.q = e.target.value; renderGallery(); });
+    $('#sortSel').addEventListener('change', e => { state.sort = e.target.value; renderGallery(); });
+    $('#resetFilters').addEventListener('click', () => {
+      state.scope = 'all'; state.cat = 'all'; state.q = ''; state.sort = 'new';
+      $('#searchInput').value = '';
+      $('#sortSel').value = 'new';
+      $$('#scopeSeg button').forEach(x => { const on = x.dataset.scope === 'all'; x.classList.toggle('on', on); x.setAttribute('aria-selected', String(on)); });
+      $$('#catPills .pill').forEach(x => x.classList.toggle('on', x.dataset.cat === 'all'));
+      renderGallery();
+    });
+    $('#gallery').addEventListener('click', e => {
+      const b = e.target.closest('[data-preview]');
+      if (b) openPreview(b.dataset.preview);
+    });
+  }
+
+  function gcardHTML(r) {
+    const c = CAT[r.category], m = monoOf(r);
+    let acts;
+    if (r.live) {
+      acts = `<a class="mini-btn go" href="${r.url}" target="_blank" rel="noopener">${r.state === 'closed' ? '종료 안내 ↗' : '열기 ↗'}</a>
+        <a class="mini-btn" href="${r.github}" target="_blank" rel="noopener">코드</a>
+        ${r.state === 'live' ? `<button type="button" class="mini-btn pv" data-preview="${esc(r.key)}">미리보기</button>` : ''}`;
+    } else {
+      acts = `<a class="mini-btn go" href="${r.github}" target="_blank" rel="noopener">GitHub에서 보기 ↗</a>`;
+    }
+    return `<article class="gcard" style="--c:${c.color}" data-key="${esc(r.key)}">
+      <div class="gcard-top">${tile(r)}<div class="gcard-tags"><span class="cat-badge" style="--c:${c.color}">${c.name}</span>${stateBadge(r)}</div></div>
+      <h3 class="gcard-title">${esc(r.title)}</h3>
+      <p class="gcard-desc">${esc(r.desc)}</p>
+      <div class="gcard-meta"><span>${mmdd(r.createdDate)} 탄생</span><span>${r.commits} 커밋</span><span>${r.sizeText}</span><span>${esc(r.lang || '문서')}</span></div>
+      <div class="gcard-actions">${acts}</div>
+    </article>`;
+  }
+
+  function renderGallery() {
+    const q = state.q.trim().toLowerCase();
+    const list = DATA.repos.filter(r => {
+      if (state.scope === 'live' && !r.live) return false;
+      if (state.scope === 'tool' && r.live) return false;
+      if (state.cat !== 'all' && r.category !== state.cat) return false;
+      if (q) {
+        const hay = [r.title, r.desc, r.story, r.key, r.full, CAT[r.category].name].join(' ').toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+    const sorters = {
+      new: (a, b) => b.created.localeCompare(a.created),
+      old: (a, b) => a.created.localeCompare(b.created),
+      commits: (a, b) => (b.commits - a.commits) || b.created.localeCompare(a.created),
+      size: (a, b) => (b.size - a.size) || b.created.localeCompare(a.created)
+    };
+    list.sort(sorters[state.sort] || sorters.new);
+    $('#gallery').innerHTML = list.length
+      ? list.map(gcardHTML).join('')
+      : `<div class="empty"><b>조건에 맞는 저장소가 없어요</b>검색어를 바꾸거나 "필터 초기화"를 눌러 보세요.</div>`;
+    const parts = [`<b>${list.length}</b>개 표시 중`, SORT_LABEL[state.sort]];
+    if (state.cat !== 'all') parts.push(CAT[state.cat].name);
+    if (q) parts.push('“' + esc(state.q.trim()) + '”');
+    $('#resultCount').innerHTML = parts.join(' · ');
+  }
+
+  /* ============================================================
+     ENDING TICKET
+     ============================================================ */
+  function ticketCells() {
+    return [
+      ['공개 저장소', nfmt(TOT.repos), '개'],
+      ['라이브 사이트', nfmt(TOT.live), '곳'],
+      ['누적 커밋', nfmt(TOT.commits), '커밋'],
+      ['활동한 날', nfmt(TOT.activeDays), '일'],
+      ['가장 뜨거운 달', BUSY.monthLabel, `${BUSY.monthCommits}커밋`],
+      ['대표 언어', 'HTML', '24개 저장소'],
+      ['가장 바쁜 하루', mmdd(BUSY.day), `${BUSY.dayCommits}커밋`],
+      ['연속 커밋', `${TOT.streak}일`, '12.08~12.26']
+    ];
+  }
+
+  function barcodeBars(seed, n) {
+    let s = seed;
+    const rnd = () => { s = (s * 1664525 + 1013904223) >>> 0; return s / 4294967296; };
+    const arr = Array.from({ length: n }, () => [0.6, 1, 1, 2, 2.6, 3.4][Math.floor(rnd() * 6)]);
+    const sum = arr.reduce((a, b) => a + b, 0);
+    return arr.map(w => +(w / sum * 100).toFixed(2));
+  }
+
+  function renderTicket() {
+    const bars = barcodeBars(20261216, 54).map(w => `<i style="flex:${w} 1 0%" aria-hidden="true"></i>`).join('');
+    const cells = ticketCells().map(([k, v, u]) => `<div class="t-cell"><span class="t-lab">${k}</span><span class="tc-v">${esc(v)}<small>${esc(u)}</small></span></div>`).join('');
+    const chips = DATA.signature.map(k => `<span>${esc(REPO[k].title.replace(/ · SPELL FORGE/, ''))}</span>`).join('');
+    $('#ticketCard').innerHTML = `<div class="ticket">
+      <div class="t-main">
+        <div class="t-top"><span>LOG 2026 · BOARDING PASS</span><span class="t-no">No. 2026-1216</span></div>
+        <div class="t-passenger"><span class="t-lab">PASSENGER</span><span class="t-name">@jini5098</span></div>
+        <div class="t-route">
+          <div class="tr-end"><span class="t-lab">FROM</span><b>2026.05.16</b><small>첫 저장소 · LOG</small></div>
+          <div class="t-arrow" aria-hidden="true"><span>✦</span>8개월</div>
+          <div class="tr-end"><span class="t-lab">TO</span><b>2026.12.26</b><small>마지막 커밋 · 16:53</small></div>
+        </div>
+        <div class="t-grid">${cells}</div>
+        <div class="t-sig"><span class="t-lab">SIGNATURE PROJECTS</span><div class="t-chips">${chips}</div></div>
+      </div>
+      <div class="t-stub">
+        <div class="t-stamp">연말 폭주 기관차</div>
+        <div class="t-stub-grid"><div class="ts-cell"><span class="t-lab">GATE</span><b>${TOT.repos}</b></div><div class="ts-cell"><span class="t-lab">SEAT</span><b>${TOT.commits}</b></div></div>
+        <div class="t-barcode" aria-hidden="true">${bars}</div>
+        <div class="t-serial">2026 · @JINI5098 · RIPLUNE</div>
+      </div>
+    </div>`;
+  }
+
+  function summaryText() {
+    return [
+      'LOG 2026 — @jini5098의 GitHub 연말정산',
+      '기간: 2026.05.16 → 2026.12.26',
+      `공개 저장소 ${TOT.repos} · 라이브 사이트 ${TOT.live} · 누적 커밋 ${TOT.commits} (활동 ${TOT.activeDays}일)`,
+      `가장 뜨거운 달: ${BUSY.monthLabel} (${BUSY.monthCommits}커밋) · 가장 바쁜 하루: ${mmdd(BUSY.day)} (${BUSY.dayCommits}커밋)`,
+      `대표 언어: HTML (24개 저장소) · 연속 커밋: ${TOT.streak}일 (12.08~12.26)`,
+      '시그니처: 스펠 포지 · FLUX ARCADE · 그림자 조각 · Vector - 자라는 AI · 리플룬 · 타이포 스튜디오',
+      '올해의 타이틀: 연말 폭주 기관차',
+      '데이터: GitHub REST API · 2026.12.26 KST 기준 공개 저장소 33개'
+    ].join('\n');
+  }
+
+  let copyFallbackOK = false;
+  async function copySummary() {
+    const text = summaryText();
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        await navigator.clipboard.writeText(text);
+        copyFallbackOK = true;
+        toast('요약을 복사했어요');
+        return true;
+      }
+    } catch (e) { /* fall through */ }
+    try {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed'; ta.style.left = '-9999px'; ta.style.top = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      const ok = document.execCommand('copy');
+      document.body.removeChild(ta);
+      copyFallbackOK = ok;
+      toast(ok ? '요약을 복사했어요' : '복사가 막혀 있어요. 아래 요약을 직접 선택해 주세요');
+      return ok;
+    } catch (e) {
+      copyFallbackOK = false;
+      toast('복사가 막혀 있어요');
+      return false;
+    }
+  }
+
+  /* ---------- PNG ticket (pure canvas 1080 × 1350) ---------- */
+  function rr(ctx, x, y, w, h, r) {
+    const rad = Math.min(r, w / 2, h / 2);
+    ctx.beginPath();
+    ctx.moveTo(x + rad, y);
+    ctx.arcTo(x + w, y, x + w, y + h, rad);
+    ctx.arcTo(x + w, y + h, x, y + h, rad);
+    ctx.arcTo(x, y + h, x, y, rad);
+    ctx.arcTo(x, y, x + w, y, rad);
+    ctx.closePath();
+  }
+
+  function buildTicketCanvas() {
+    const W = 1080, H = 1350;
+    const cvs = document.createElement('canvas');
+    cvs.width = W; cvs.height = H;
+    const x = cvs.getContext('2d');
+    const MONOF = '"JetBrains Mono", "Noto Sans CJK KR", "Malgun Gothic", monospace';
+    const SANSF = '"Pretendard Variable", Pretendard, "Noto Sans CJK KR", "Malgun Gothic", sans-serif';
+    let seed = 20261216;
+    const rnd = () => { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; };
+
+    // background
+    x.fillStyle = '#06070d'; x.fillRect(0, 0, W, H);
+    let g = x.createRadialGradient(40, -40, 0, 40, -40, 780);
+    g.addColorStop(0, 'rgba(63,245,198,.30)'); g.addColorStop(.45, 'rgba(63,245,198,.07)'); g.addColorStop(1, 'rgba(0,0,0,0)');
+    x.fillStyle = g; x.fillRect(0, 0, W, H);
+    g = x.createRadialGradient(W - 60, H + 40, 0, W - 60, H + 40, 820);
+    g.addColorStop(0, 'rgba(167,139,250,.30)'); g.addColorStop(.5, 'rgba(167,139,250,.06)'); g.addColorStop(1, 'rgba(0,0,0,0)');
+    x.fillStyle = g; x.fillRect(0, 0, W, H);
+    g = x.createRadialGradient(W * .72, 60, 0, W * .72, 60, 420);
+    g.addColorStop(0, 'rgba(255,196,77,.14)'); g.addColorStop(1, 'rgba(0,0,0,0)');
+    x.fillStyle = g; x.fillRect(0, 0, W, H);
+
+    // stars
+    for (let i = 0; i < 190; i++) {
+      const sx = rnd() * W, sy = rnd() * H, sr = rnd() * 1.7 + 0.4;
+      x.globalAlpha = 0.12 + rnd() * 0.5;
+      x.fillStyle = rnd() > 0.86 ? '#3FF5C6' : (rnd() > 0.82 ? '#A78BFA' : '#ffffff');
+      x.beginPath(); x.arc(sx, sy, sr, 0, Math.PI * 2); x.fill();
+    }
+    x.globalAlpha = 1;
+
+    // outer frame
+    rr(x, 34, 34, W - 68, H - 68, 42);
+    x.strokeStyle = 'rgba(255,255,255,.16)'; x.lineWidth = 2; x.stroke();
+    rr(x, 46, 46, W - 92, H - 92, 34);
+    x.strokeStyle = 'rgba(255,255,255,.06)'; x.lineWidth = 1; x.stroke();
+
+    // header
+    x.textBaseline = 'alphabetic'; x.textAlign = 'left';
+    x.fillStyle = '#3FF5C6'; x.font = `700 22px ${MONOF}`;
+    x.fillText('BOARDING PASS  ·  LOG 2026', 84, 116);
+    x.textAlign = 'right'; x.fillStyle = '#8c94ab'; x.font = `600 20px ${MONOF}`;
+    x.fillText('No. 2026-1216', W - 84, 116);
+    x.textAlign = 'left';
+
+    // passenger
+    x.fillStyle = '#5f6780'; x.font = `600 17px ${MONOF}`;
+    x.fillText('P A S S E N G E R', 86, 168);
+    x.fillStyle = '#f3f5fb'; x.font = `800 96px ${SANSF}`;
+    x.fillText('@jini5098', 80, 256);
+    x.fillStyle = '#c6cce0'; x.font = `600 29px ${SANSF}`;
+    x.fillText('한 사람이 8개월간 쏘아 올린 33개의 세계', 86, 306);
+
+    // route
+    x.fillStyle = '#5f6780'; x.font = `600 16px ${MONOF}`;
+    x.fillText('FROM', 86, 366); x.fillText('TO', 700, 366);
+    x.fillStyle = '#f3f5fb'; x.font = `700 44px ${MONOF}`;
+    x.fillText('2026.05.16', 84, 418);
+    x.fillText('2026.12.26', 698, 418);
+    // dashed line + star between
+    x.strokeStyle = 'rgba(255,255,255,.26)'; x.lineWidth = 2; x.setLineDash([7, 8]); x.beginPath();
+    x.moveTo(410, 402); x.lineTo(660, 402); x.stroke(); x.setLineDash([]);
+    x.fillStyle = '#3FF5C6'; x.font = `700 22px ${SANSF}`; x.textAlign = 'center'; x.fillText('✦', 535, 410); x.textAlign = 'left';
+    x.fillStyle = '#8c94ab'; x.font = `500 17px ${SANSF}`;
+    x.fillText('첫 저장소 · LOG', 86, 444); x.fillText('마지막 커밋 · 16:53', 698, 444);
+
+    // divider
+    const dash = (y) => { x.strokeStyle = 'rgba(255,255,255,.14)'; x.lineWidth = 2; x.setLineDash([4, 9]); x.beginPath(); x.moveTo(84, y); x.lineTo(W - 84, y); x.stroke(); x.setLineDash([]); };
+    dash(476);
+
+    // stats grid 2 x 4
+    const cells = ticketCells();
+    const gx = 84, gy = 500, cw = (W - 168 - 26) / 2, ch = 96;
+    for (let i = 0; i < cells.length; i++) {
+      const col = i % 2, row = Math.floor(i / 2);
+      const cx = gx + col * (cw + 26), cy = gy + row * ch;
+      x.fillStyle = '#5f6780'; x.font = `600 17px ${MONOF}`;
+      x.fillText(cells[i][0], cx, cy + 22);
+      x.fillStyle = '#f3f5fb'; x.font = `800 44px ${SANSF}`;
+      x.fillText(cells[i][1], cx, cy + 72);
+      const vw = x.measureText(cells[i][1]).width;
+      x.fillStyle = '#8c94ab'; x.font = `600 21px ${SANSF}`;
+      x.fillText(cells[i][2], cx + vw + 10, cy + 72);
+      if (col === 0) { x.strokeStyle = 'rgba(255,255,255,.06)'; x.lineWidth = 1; x.beginPath(); x.moveTo(gx + cw + 13, cy + 6); x.lineTo(gx + cw + 13, cy + 84); x.stroke(); }
+    }
+    dash(500 + 4 * 96 + 10); // 894
+
+    // signature chips (wrap)
+    x.fillStyle = '#8c94ab'; x.font = `600 17px ${MONOF}`;
+    x.fillText('S I G N A T U R E   P R O J E C T S', 86, 930);
+    const sigs = DATA.signature.map(k => REPO[k].title.replace(/ · SPELL FORGE/, ''));
+    let cxp = 84, cyp = 950;
+    x.font = `600 24px ${SANSF}`;
+    for (const s of sigs) {
+      const tw = x.measureText(s).width + 34;
+      if (cxp + tw > W - 84) { cxp = 84; cyp += 52; }
+      rr(x, cxp, cyp, tw, 44, 12);
+      x.fillStyle = 'rgba(255,255,255,.05)'; x.fill();
+      x.strokeStyle = 'rgba(255,255,255,.14)'; x.lineWidth = 1.5; x.stroke();
+      x.fillStyle = '#c6cce0'; x.fillText(s, cxp + 17, cyp + 30);
+      cxp += tw + 10;
+    }
+
+    // title + stamp
+    const ty = 1098;
+    x.fillStyle = '#5f6780'; x.font = `600 17px ${MONOF}`;
+    x.fillText('올 해 의  타 이 틀', 86, ty);
+    const tg = x.createLinearGradient(84, 0, 560, 0);
+    tg.addColorStop(0, '#ffffff'); tg.addColorStop(.55, '#9ff3e0'); tg.addColorStop(1, '#c6b8ff');
+    x.fillStyle = tg; x.font = `900 58px ${SANSF}`;
+    x.fillText('연말 폭주 기관차', 82, ty + 60);
+
+    // stamp box (rotated)
+    x.save();
+    x.translate(W - 190, ty + 28); x.rotate(-6 * Math.PI / 180);
+    rr(x, -112, -42, 224, 84, 16);
+    x.strokeStyle = 'rgba(63,245,198,.85)'; x.lineWidth = 3; x.stroke();
+    x.fillStyle = '#3FF5C6'; x.textAlign = 'center'; x.font = `800 26px ${MONOF}`;
+    x.fillText('LOG 2026', 0, 4);
+    x.font = `600 14px ${MONOF}`; x.fillStyle = 'rgba(63,245,198,.8)';
+    x.fillText('YEAR IN REVIEW', 0, 26);
+    x.restore();
+    x.textAlign = 'left';
+
+    // barcode
+    const bx = 84, by = 1196, bw = W - 168, bh = 50;
+    rr(x, bx, by, bw, bh, 10); x.fillStyle = '#f3f5fb'; x.fill();
+    const bars = barcodeBars(20261216, 54);
+    let cur = bx + 12; const innerW = bw - 24;
+    for (let i = 0; i < bars.length; i++) {
+      const w = innerW * bars[i] / 100;
+      x.fillStyle = '#06070d';
+      if (i % 2 === 0) x.fillRect(cur, by + 7, Math.max(1.5, w), bh - 14);
+      cur += w;
+    }
+    // footer
+    x.fillStyle = '#5f6780'; x.font = `500 18px ${MONOF}`;
+    x.fillText('github.com/jini5098 · jini5098.github.io', 84, 1288);
+    x.textAlign = 'right';
+    x.fillText('33 REPOS · 28 LIVE · 623 COMMITS', W - 84, 1288);
+    x.textAlign = 'left';
+    return cvs;
+  }
+
+  function exportTicketPNG() {
+    return (async () => {
+      try { if (document.fonts && document.fonts.ready) await document.fonts.ready; } catch (e) { /* ignore */ }
+      try { if (document.fonts && document.fonts.load) { await Promise.all([document.fonts.load(`800 46px "Pretendard Variable"`, '공개 저장소'), document.fonts.load(`700 22px "JetBrains Mono"`, 'LOG 2026')]); } } catch (e) { /* ignore */ }
+      const cvs = buildTicketCanvas();
+      return await new Promise(resolve => {
+        const finish = ok => {
+          toast(ok ? 'LOG 2026 티켓 PNG를 저장했어요' : 'PNG 저장이 막혀 있어요');
+          resolve(ok);
+        };
+        try {
+          cvs.toBlob(blob => {
+            if (!blob) return finish(false);
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url; a.download = 'LOG-2026-ticket.png';
+            document.body.appendChild(a); a.click(); a.remove();
+            setTimeout(() => URL.revokeObjectURL(url), 5000);
+            finish(true);
+          }, 'image/png');
+        } catch (e) { finish(false); }
+      });
+    })();
+  }
+
+  function initTicket() {
+    $('#pngBtn').addEventListener('click', () => { exportTicketPNG(); });
+    $('#copyBtn').addEventListener('click', () => { copySummary(); });
+  }
+
+  /* ============================================================
+     SCROLL SPY + KEYBOARD
+     ============================================================ */
+  const inView = { stories: false, timeline: false };
+  function initSpy() {
+    const ids = ['hero', 'timeline', 'stories', 'archive', 'ticket'];
+    const navLinks = $$('#nav a');
+    const setActive = id => navLinks.forEach(a => a.classList.toggle('active', a.dataset.spy === id));
+    if ('IntersectionObserver' in window) {
+      const obs = new IntersectionObserver(entries => {
+        entries.forEach(en => {
+          const id = en.target.id;
+          if (id === 'stories') inView.stories = en.isIntersecting;
+          if (id === 'timeline') inView.timeline = en.isIntersecting;
+          if (en.isIntersecting) setActive(id);
+        });
+      }, { rootMargin: '-42% 0px -52% 0px', threshold: 0 });
+      ids.forEach(id => { const el = document.getElementById(id); if (el) obs.observe(el); });
+    }
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') { closePreview(); return; }
+      const t = e.target;
+      if (t && (t.tagName === 'INPUT' || t.tagName === 'SELECT' || t.tagName === 'TEXTAREA' || t.isContentEditable)) return;
+      if (e.altKey || e.ctrlKey || e.metaKey) return;
+      if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+        const dir = e.key === 'ArrowRight' ? 1 : -1;
+        if ($('#previewModal').classList.contains('open')) return;
+        if (inView.stories) { e.preventDefault(); goSlide(state.slide + dir); }
+        else if (inView.timeline) { e.preventDefault(); selectDate(state.dayIndex + dir); }
+      }
+    });
+  }
+
+  /* ============================================================
+     INIT
+     ============================================================ */
+  function init() {
+    renderHero();
+    initTimeline();
+    renderMonthBar();
+    renderMonthChart();
+    renderMonthNote();
+    renderCalendar();
+    renderScrub();
+    renderSpot();
+    initPreview();
+    renderStories();
+    initStories();
+    initArchiveControls();
+    renderGallery();
+    renderTicket();
+    initTicket();
+    initSound();
+    initSpy();
+    initStars();
+  }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+  else init();
+
+  // test/debug bridge (harmless, read-mostly)
+  window.__LOG2026 = {
+    DATA, state,
+    selectDate, selectMonth, goSlide,
+    openPreview, closePreview,
+    renderGallery,
+    exportTicketPNG, buildTicketCanvas, summaryText, copySummary,
+    get copyOK() { return copyFallbackOK; }
+  };
+})();
+
+</script>
+</body>
+</html>
